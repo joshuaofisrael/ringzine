@@ -1,4 +1,8 @@
 ---
+archived: true
+archivedOn: "2026-12-06"
+redirectTo: "/articles/2026-11-21-wwe-smackdown-results-november-20-2026/"
+archiveReason: "Merged into the 20 November 2026 SmackDown results story. Original text kept in this file."
 title: Kevin Owens finally beat GUNTHER, and then Sami Zayn ruined his night with one kick
 date: '2026-11-21T14:05:00.000Z'
 updatedAt: '2026-11-21T14:05:00.000Z'

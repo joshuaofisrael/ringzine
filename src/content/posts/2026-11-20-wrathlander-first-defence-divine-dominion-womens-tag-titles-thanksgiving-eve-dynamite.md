@@ -1,7 +1,8 @@
 ---
 title: Divine Dominion say WrathLander have never beaten them, and they get the chance to prove it for the titles on Thanksgiving Eve
 date: '2026-11-20T14:10:00.000Z'
-updatedAt: '2026-11-20T14:10:00.000Z'
+updatedAt: "2026-12-06"
+eventDate: "2026-11-25"
 category: AEW
 status: confirmed
 summary: New AEW Women's World Tag Team Champions Harley Cameron and Kris Statlander will make their first defence against former champions Megan Bayne and Lena Kross on the Thanksgiving Eve Dynamite in Omaha next Wednesday.

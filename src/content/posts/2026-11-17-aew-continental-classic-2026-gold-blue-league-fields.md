@@ -1,7 +1,8 @@
 ---
 title: 'AEW reveals the 2026 Continental Classic leagues: Moxley and Ciampa in Gold, Page and Ricochet in Blue'
 date: '2026-11-17T14:10:00.000Z'
-updatedAt: '2026-11-17T14:10:00.000Z'
+updatedAt: "2026-12-06"
+eventDate: "2026-12-19"
 category: AEW
 status: confirmed
 summary: Twelve wrestlers are split into two round robin leagues of six. Semifinals and the final are set for AEW Worlds End in Minneapolis on 19 December, under Continental Rules with a 20 minute time limit.
@@ -46,3 +47,9 @@ The top two in each league advance. The winner of the Blue League meets the runn
 ## Who to watch
 
 Moxley and Page are former AEW World Champions, and the Gold League mixes veterans like Ciampa with younger names in Knight, Wayne and Bailey. Every wrestler starts at zero points, so early results on Dynamite and Collision will quickly shape both tables.
+
+## Early league matches already reported
+
+The tournament page is the entry list, not a live table. On 18 November Dynamite, [Bandido beat Hangman Adam Page](/articles/2026-11-19-bandido-beats-hangman-page-continental-classic-blue-league-dynamite-november-18/) to take the first three points in the Blue League. That report cites Sports Illustrated, Fightful and Slam Wrestling.
+
+The [Dragunov Collision story](/articles/2026-11-19-ilja-dragunov-rejects-don-callis-defends-national-title-el-clon-collision/) says F4W listed three league matches for 21 November: Brody King against Daniel Garcia, Ricochet against Jay White, and Tommaso Ciampa against Kevin Knight, plus Dragunov against El Clon for the National Championship. This page does not have those results. Standings after the Bandido match are not filled in here. Worlds End, the date AEW gave for the semifinals and the final, is 19 December.

@@ -1,7 +1,8 @@
 ---
 title: Ilja Dragunov told Don Callis no, so his first National title defence is this Saturday against El Clon
 date: '2026-11-19T17:30:00.000Z'
-updatedAt: '2026-11-19T17:30:00.000Z'
+updatedAt: "2026-12-06"
+eventDate: "2026-11-21"
 category: AEW
 status: confirmed
 summary: New AEW National Champion Ilja Dragunov turned down an offer to join the Don Callis Family on Dynamite and offered to defend against any member. Callis picked El Clon, and the match is official for Saturday's Collision.

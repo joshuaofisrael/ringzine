@@ -1,7 +1,7 @@
 ---
 title: Tony Khan says three private planes saved the Full Gear card and confirms Persephone is signed for years
 date: '2026-11-16T14:00:00.000Z'
-updatedAt: '2026-11-16T14:00:00.000Z'
+updatedAt: "2026-12-06"
 category: AEW
 status: confirmed
 summary: At the post show media scrum, the AEW president said chartered flights got talent to Phoenix after Friday's FAA ground stop. He also said Persephone will stay beyond 2026 and claimed Full Gear pay per view buys rose year on year.
@@ -41,6 +41,12 @@ Asked about reports that Persephone's deal could expire this year, Khan said she
 
 ## MJF, business and the Continental Classic
 
-Khan confirmed MJF will appear on Wednesday's Dynamite after his return at the end of Full Gear. He claimed Full Gear pay per view buys were well up on last year but gave no figures, so that cannot be checked.
+Khan said MJF would appear on Dynamite on 18 November, after his return at the end of Full Gear. He claimed Full Gear pay per view buys were well up on last year but gave no figures, so that cannot be checked.
 
 The Continental Classic field is due to be revealed on Monday during halftime of Monday Night Football, with Khan and Tony Schiavone hosting the selection special. Khan also said AEW is changing action figure partners, with new lines due before the holidays.
+
+## The card those planes were there to protect
+
+The title matches still happened in Phoenix. RingZine's reports, each tied to AEW or another named outlet, include [Will Ospreay keeping the world title and MJF returning](/articles/2026-11-15-aew-full-gear-2026-ospreay-retains-mjf-returns/), [Mercedes Moné keeping the women's world title](/articles/2026-11-15-mercedes-mone-retains-marina-shafir-full-gear-2026/), and [Ilja Dragunov winning the National Championship](/articles/2026-11-15-ilja-dragunov-wins-aew-national-title-full-gear-ciampa/).
+
+MJF did speak on the 18 November Dynamite. [He challenged Will Ospreay](/articles/2026-11-19-mjf-challenges-will-ospreay-title-vs-title-aew-worlds-end/) to put both versions of the world title on the line at Worlds End. That report says AEW had not made the match official. The league field Khan teased is in the [Continental Classic guide](/articles/2026-11-17-aew-continental-classic-2026-gold-blue-league-fields/).

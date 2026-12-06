@@ -1,7 +1,8 @@
 ---
 title: Tony Khan confirms the Kasper Brothers, formerly the Creed Brothers, are All Elite after their Full Gear debut
 date: '2026-11-16T13:50:00.000Z'
-updatedAt: '2026-11-16T13:50:00.000Z'
+updatedAt: "2026-12-06"
+eventDate: "2026-11-18"
 category: AEW
 status: confirmed
 summary: Jacob and Drew Kasper attacked The Young Bucks and the Motor City Machine Guns in Phoenix, then Khan posted that the pair are signed. Their WWE run ended in early November.

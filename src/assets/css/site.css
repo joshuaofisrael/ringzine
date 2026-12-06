@@ -712,7 +712,8 @@ main:focus { outline: none; }
   font-size: 0.95rem;
 }
 
-.article-disclaimer {
+.article-disclaimer,
+.checked-on {
   background: var(--card);
   border: 1px solid var(--line);
   border-left: 4px solid var(--ink);

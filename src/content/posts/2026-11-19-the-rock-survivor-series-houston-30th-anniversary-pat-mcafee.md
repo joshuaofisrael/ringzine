@@ -1,7 +1,9 @@
 ---
 title: '"I would not miss next week for the world": The Rock says he is coming to Survivor Series in Houston'
 date: '2026-11-19T14:15:00.000Z'
-updatedAt: '2026-11-19T14:15:00.000Z'
+updatedAt: "2026-12-06"
+checkedOn: "2026-12-06"
+eventDate: "2026-11-28"
 category: WWE
 status: confirmed
 summary: 'The Rock told The Pat McAfee Show he will be in Houston for Survivor Series: WarGames on Saturday 28 November, the 30th anniversary of his WWE debut. WWE has not said whether he will appear on the show itself.'
@@ -37,6 +39,12 @@ The Rock will be in Houston for Survivor Series. "The Rock just announced on 'Th
 WWE confirmed it in [an article on WWE.com](https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series). "I would not miss next week for the world," The Rock told McAfee. "I'm going to Houston for Survivor Series and I can't wait."
 
 WWE says this year's Survivor Series: WarGames marks the 30th anniversary of his WWE debut. The company has not said whether he will appear on the show itself or in what role, so for now all that is confirmed is that he will be in Houston.
+
+## After the show date
+
+RingZine opened [WWE's article](https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series) again on 6 December 2026. It is still the announcement published on 18 November. It still quotes the lines above, and it still does not say whether The Rock appeared on the Survivor Series broadcast. This page does not add an appearance the article does not report.
+
+For how Team USA's lineup changed on the last SmackDown before the show, see the [20 November results](/articles/2026-11-21-wwe-smackdown-results-november-20-2026/).
 
 ## When and how to watch
 
