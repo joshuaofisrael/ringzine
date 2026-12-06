@@ -21,6 +21,14 @@ layout: layouts/base.njk
     <p class="dek">{{ summary }}</p>
     {% endif %}
     <p class="last-updated">Last updated <time datetime="{{ (updatedAt or page.date) | isoDate }}">{{ (updatedAt or page.date) | displayDate }}</time></p>
+    {% set eventPassed = eventDate and (eventDate | eventHasPassed) %}
+    {% if checkedOn and eventPassed %}
+    <p class="checked-on" role="note">Checked on <time datetime="{{ checkedOn | isoDate }}">{{ checkedOn | displayDate }}</time>. The event date on this page has passed. This is an archive of what the cited sources said, not a later result.</p>
+    {% elif checkedOn %}
+    <p class="checked-on" role="note">Checked on <time datetime="{{ checkedOn | isoDate }}">{{ checkedOn | displayDate }}</time>.</p>
+    {% elif eventPassed %}
+    <p class="checked-on" role="note">The event date on this page has passed. This is an archive of what the cited sources said, not a later result.</p>
+    {% endif %}
   </header>
   {% if disclaimer == "health" %}
   <p class="article-disclaimer" role="note">This is not health or medical advice. It is a report. A decision about your own health belongs with a qualified clinician.</p>

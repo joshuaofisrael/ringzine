@@ -1,4 +1,8 @@
 ---
+archived: true
+archivedOn: "2026-12-06"
+redirectTo: "/articles/2026-11-18-wwe-nxt-results-november-17-2026/"
+archiveReason: "Merged into the 17 November 2026 NXT results story. Original text kept in this file."
 title: Zilla Fatu beats DarkState's Dion Lennox on NXT after Los Perros del Mal crash the match
 date: '2026-11-18T13:40:00.000Z'
 updatedAt: '2026-11-18T13:40:00.000Z'

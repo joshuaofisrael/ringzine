@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import site from "./src/_data/site.js";
-import { coerceDate, formatDisplayDate, isFreshNews, isPendingPublication, toIso, toRfc822 } from "./lib/dates.js";
+import { coerceDate, eventHasPassed, formatDisplayDate, isFreshNews, isPendingPublication, toIso, toRfc822 } from "./lib/dates.js";
 import { freshNewsPosts, renderNewsSitemap } from "./lib/news-sitemap.js";
 import { absoluteUrl, pathPrefixFromSiteUrl, prefixRootUrls } from "./lib/site-url.js";
 import { buildCrumbs, renderBreadcrumbNav, renderJsonLd } from "./lib/structured-data.js";
@@ -47,6 +47,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isoDate", toIso);
   eleventyConfig.addFilter("rfc822", toRfc822);
   eleventyConfig.addFilter("isFreshNews", (value) => isFreshNews(value));
+eleventyConfig.addFilter("eventHasPassed", (value) => eventHasPassed(value));
   eleventyConfig.addFilter("freshNewsPosts", (posts) => freshNewsPosts(posts));
   eleventyConfig.addShortcode("newsSitemap", function (posts) {
     return renderNewsSitemap({ posts, site });

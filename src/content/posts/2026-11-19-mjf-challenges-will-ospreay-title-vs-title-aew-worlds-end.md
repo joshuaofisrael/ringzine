@@ -2,6 +2,7 @@
 title: MJF says he is the real AEW World Champion, and wants Will Ospreay in a title vs title match at Worlds End
 date: '2026-11-19T17:25:00.000Z'
 updatedAt: '2026-11-19T17:25:00.000Z'
+eventDate: "2026-12-19"
 category: AEW
 status: confirmed
 summary: On Dynamite, MJF challenged Will Ospreay to a match at Worlds End for both versions of the AEW World Championship. AEW has not made it official yet.

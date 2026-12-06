@@ -1,4 +1,8 @@
 ---
+archived: true
+archivedOn: "2026-12-06"
+redirectTo: "/articles/2026-11-18-wwe-nxt-results-november-17-2026/"
+archiveReason: "Merged into the 17 November 2026 NXT results story. Original text kept in this file."
 title: Kelani Jordan keeps the NXT Women's Championship by getting herself disqualified against Kendal Grey
 date: '2026-11-18T13:50:00.000Z'
 updatedAt: '2026-11-18T13:50:00.000Z'

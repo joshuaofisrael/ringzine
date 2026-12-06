@@ -113,4 +113,47 @@ test("RingZine production build", { timeout: 120000 }, () => {
     const newsroom = graph.find((n) => n["@type"] === "NewsMediaOrganization");
     assert.equal(newsroom.name, "RingZine");
   }
+
+  const nxt = read("articles/2026-11-18-wwe-nxt-results-november-17-2026/index.html");
+  const smackdown = read("articles/2026-11-21-wwe-smackdown-results-november-20-2026/index.html");
+  assert.match(nxt, /Checked on/);
+  assert.match(nxt, /Tables, Ladders and Chairs/);
+  assert.match(nxt, /https:\/\/www\.wwe\.com\/shows\/wwenxt\/2026-11-24\/results/);
+  assert.doesNotMatch(nxt, /not a later result/);
+  assert.match(smackdown, /Checked on/);
+  assert.match(smackdown, /Helluva Kick/);
+  assert.match(read("articles/2026-11-19-the-rock-survivor-series-houston-30th-anniversary-pat-mcafee/index.html"), /not a later result/);
+  assert.match(read("articles/2026-11-20-wrathlander-first-defence-divine-dominion-womens-tag-titles-thanksgiving-eve-dynamite/index.html"), /not a later result/);
+  assert.doesNotMatch(read("articles/2026-11-19-mjf-challenges-will-ospreay-title-vs-title-aew-worlds-end/index.html"), /not a later result/);
+
+  for (const gone of [
+    "articles/2026-11-18-zilla-fatu-beats-dion-lennox-los-perros-del-mal-darkstate-nxt/index.html",
+    "articles/2026-11-18-kelani-jordan-retains-nxt-womens-title-dq-kendal-grey-november-17/index.html",
+    "articles/2026-11-21-smackdown-kevin-owens-beats-gunther-sami-zayn-helluva-kick-november-20/index.html",
+    "articles/2026-11-21-team-usa-fifth-member-trick-williams-knee-damian-priest-duggan-cody-rhodes-raw-reveal/index.html",
+  ]) {
+    assert.equal(fs.existsSync(path.join(out, gone)), false, gone);
+  }
+  const redirects = read("_redirects");
+  assert.match(redirects, /\/articles\/2026-11-18-zilla-fatu-beats-dion-lennox-los-perros-del-mal-darkstate-nxt\/ \/articles\/2026-11-18-wwe-nxt-results-november-17-2026\/ 301/);
+  assert.match(redirects, /\/articles\/2026-11-21-team-usa-fifth-member-trick-williams-knee-damian-priest-duggan-cody-rhodes-raw-reveal\/ \/articles\/2026-11-21-wwe-smackdown-results-november-20-2026\/ 301/);
+
+  assert.match(read("category/wwe/index.html"), /name="robots" content="index, follow"/);
+  assert.match(read("category/aew/index.html"), /name="robots" content="index, follow"/);
+  assert.match(read("topics/wwe/index.html"), /name="robots" content="index, follow"/);
+  assert.match(read("topics/aew/index.html"), /name="robots" content="index, follow"/);
+  const tagPages = walk(path.join(out, "tags")).filter((file) => file.endsWith("index.html"));
+  assert.ok(tagPages.length > 10, "expected tag pages");
+  for (const file of tagPages) {
+    assert.match(fs.readFileSync(file, "utf8"), /noindex, nofollow/, path.relative(out, file));
+  }
+  assert.doesNotMatch(read("sitemap.xml"), /\/tags\//);
+  assert.match(read("sitemap.xml"), /\/category\/wwe\//);
+  assert.match(read("sitemap.xml"), /\/topics\/aew\//);
+  assert.match(read("feed.xml"), /2026-11-18-wwe-nxt-results-november-17-2026/);
+  assert.match(read("atom.xml"), /2026-11-21-wwe-smackdown-results-november-20-2026/);
+  assert.doesNotMatch(read("feed.xml"), /zilla-fatu-beats-dion-lennox/);
+  assert.match(read("index.html"), /static\.cloudflareinsights\.com\/beacon\.min\.js/);
+  assert.match(read("index.html"), /eac63f2b5dbc4539a2d95249baab6472/);
+  assert.match(read("articles/2026-11-18-wwe-nxt-results-november-17-2026/index.html"), /static\.cloudflareinsights\.com\/beacon\.min\.js/);
 });

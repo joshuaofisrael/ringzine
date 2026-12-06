@@ -6,9 +6,8 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/tags/{{ tag | slugify }}/"
 layout: layouts/section.njk
-# Tag listings are thin link lists: noindex + out of sitemap (AdSense low-value fix, 20 Nov 2026)
-noindex: true
-sitemapIgnore: true
+# noindex and sitemapIgnore are computed in tag-pages.11tydata.js.
+# A tag is indexed only with a unique intro in src/_data/tagHubs.js and at least three stories.
 ---
 {% set stories = collections.publishedPosts | whereTag(tag) %}
 {% set emptyNote = "No published story uses this tag." %}
