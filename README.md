@@ -50,7 +50,7 @@ Rules:
 
 ## Analytics and consent
 
-GA4 (`site.ga4MeasurementId`) loads only after the visitor accepts in the `#mtm-consent` banner (`src/assets/js/consent.js`). Consent Mode defaults to denied. The choice is stored under `mtm-analytics-consent`; the footer Cookie choices button reopens the banner.
+GA4 (`site.ga4MeasurementId`) loads on every page from `src/_includes/partials/head.njk` (Consent Mode v2, advanced). In the EEA, UK and Switzerland, `analytics_storage` defaults to denied until Accept. Elsewhere it defaults to granted. The choice is stored under `mtm-analytics-consent`. A stored Reject is applied before `gtag('config')`. The footer Cookie choices button reopens the banner (`src/assets/js/consent.js`). Ad storage stays denied.
 
 ## Contact
 

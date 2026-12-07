@@ -20,7 +20,7 @@ const site = {
   indexNowKey: "8eadc25e650bf6cf04df6f0295221f48",
   // Cloudflare Web Analytics token. Empty until the ringzine.com site is added in Cloudflare.
   cloudflareAnalyticsToken: "eac63f2b5dbc4539a2d95249baab6472",
-  // GA4 measurement id. consent.js loads gtag only after Accept.
+  // GA4 measurement id. gtag.js loads on every page (Consent Mode v2).
   ga4MeasurementId: "G-6XNF3J2GZD",
   homePhoto: {
     src: "home-hero",
