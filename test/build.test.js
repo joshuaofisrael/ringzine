@@ -62,17 +62,31 @@ test("RingZine production build", { timeout: 120000 }, () => {
     if (legal) assert.ok(text.replace(/\s+/g, " ").includes(LEGAL), `${rel} is missing the legal line`);
     if (!legal) assert.doesNotMatch(text, /©|All rights reserved/, `${rel} has a copyright line`);
     if (src.includes("<head")) {
-      assert.match(src, /window\.__mtmGaId\s*=\s*"G-6XNF3J2GZD"/, `${rel} missing GA id`);
-      assert.match(src, /\/assets\/js\/consent\.js/, `${rel} missing consent script`);
-      assert.doesNotMatch(src, /googletagmanager\.com\/gtag\/js\?id=/, `${rel} loads gtag before consent`);
+      const head = src.slice(src.indexOf("<head"), src.indexOf("</head>"));
+      assert.match(head, /https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-6XNF3J2GZD/, `${rel} missing unconditional gtag.js`);
+      assert.match(head, /\/assets\/js\/consent\.js/, `${rel} missing consent script`);
       assert.match(src, /data-consent-open/, `${rel} missing cookie choices button`);
+      assert.doesNotMatch(head, /ga-disable-|type="text\/plain"/, `${rel} still gates gtag`);
+      const deniedDefault = head.indexOf("analytics_storage:'denied',region:");
+      const grantedDefault = head.indexOf("analytics_storage:'granted'");
+      const deniedUpdate = head.indexOf("stored === 'denied'");
+      const configAt = head.indexOf("gtag('config', \"G-6XNF3J2GZD\"");
+      assert.ok(deniedDefault !== -1 && grantedDefault !== -1 && deniedUpdate !== -1 && configAt !== -1, `${rel} missing consent mode calls`);
+      assert.ok(deniedDefault < grantedDefault && deniedUpdate < configAt, `${rel} consent order is wrong`);
+      for (const code of ["AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT", "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO", "GB", "CH"]) {
+        assert.ok(head.includes("'" + code + "'"), `${rel} missing region ${code}`);
+      }
+      assert.match(head, /wait_for_update:500/);
+      assert.match(head, /ad_storage:'denied'/);
     }
   }
 
   const consent = read("assets/js/consent.js");
-  for (const needle of ["mtm-consent", "mtm-analytics-consent", '"acc"', '"rej"', "data-consent-open", "denied", "granted"]) {
+  for (const needle of ["mtm-consent", "mtm-analytics-consent", '"acc"', '"rej"', "data-consent-open", "denied", "granted", "consent\", \"update\""]) {
     assert.ok(consent.includes(needle) || consent.includes(needle.replace(/"/g, "'")), `consent.js missing ${needle}`);
   }
+  assert.doesNotMatch(consent, /googletagmanager\.com\/gtag\/js/);
+  assert.doesNotMatch(consent, /ga-disable-/);
 
   const contact = read("contact/index.html");
   assert.match(contact, /action="https:\/\/formsubmit\.co\/4497ee41a1200e746e967998473d21da"/);
@@ -81,6 +95,10 @@ test("RingZine production build", { timeout: 120000 }, () => {
 
   const privacy = visible(read("privacy/index.html"));
   assert.match(privacy, /Google Analytics 4/);
+  assert.match(privacy, /Google Analytics loads on every visit/);
+  assert.match(privacy, /cookieless pings/);
+  assert.match(privacy, /EEA, UK and Switzerland/);
+  assert.doesNotMatch(privacy, /does not load|is not loaded unless/i);
   assert.match(privacy, /Google AdSense/);
   assert.match(privacy, /third party vendors/);
   assert.match(privacy, /cookies/);
