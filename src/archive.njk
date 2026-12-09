@@ -1,10 +1,24 @@
 ---
 layout: layouts/section.njk
 title: Archive
-summary: Every published story, newest first.
+summary: Every published RingZine story, newest first, including previews that stayed up after the show.
 permalink: /archive/
-updatedAt: 2026-11-21
+updatedAt: 2026-12-09
 ---
+<figure class="story-figure">
+  {% set srcBase = "how-battle-royal-works-hero" %}
+  {% set imageAlt = "A packed arena seen from high above, with a lit wrestling ring in the middle and thousands of small lights in the crowd" %}
+  {% set imageWidth = 1280 %}
+  {% set imageHeight = 720 %}
+  {% set imageLoading = "eager" %}
+  {% include "partials/picture.njk" %}
+  {% include "partials/image-policy-caption.njk" %}
+</figure>
+<div class="prose">
+  <p>This is every published story, newest first. The picture is an arena made for the site, not a show we covered. Dates on the cards are publication dates. A recap filed the morning after a Sunday pay per view carries the later date, so do not treat the stamp as the bell time. Last updated, on the article itself, moves when we change a fact. The publication date does not.</p>
+  <p>Previews stay in this list after the result exists. They are what was advertised. The result is what the company, or a named outlet, said happened. Keeping both is the point. A reader who only sees the result cannot tell that a match was added, dropped, or retitled on the way to the ring. If you are looking for the finish, open the result. If you are looking for the original card, open the preview. Neither page is a leftover.</p>
+  <p>The label still applies when a story is old. A Rumor from October is still a rumor in December unless the article was updated to say the company confirmed it. We do not silently reclassify the archive. Scroll the <a href="{{ '/topics/wwe/' | url }}">WWE hub</a> or the <a href="{{ '/topics/aew/' | url }}">AEW hub</a> if you want the guides separated from this stream. Those hubs explain the match types. This page does not. It is the file.</p>
+</div>
 {% set stories = collections.publishedPosts %}
 {% set emptyNote = "No story has been published yet." %}
 {% include "partials/story-list.njk" %}

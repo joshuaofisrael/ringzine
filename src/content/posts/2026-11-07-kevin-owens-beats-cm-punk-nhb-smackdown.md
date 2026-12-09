@@ -1,7 +1,7 @@
 ---
 title: Kevin Owens beats CM Punk in No Holds Barred on SmackDown
 date: '2026-11-07'
-updatedAt: '2026-11-07'
+updatedAt: '2026-12-09'
 category: WWE
 status: confirmed
 summary: WWE said Kevin Owens defeated CM Punk in a No Holds Barred match on SmackDown.
@@ -43,6 +43,6 @@ Earlier in the same show window, WWE [announced](https://x.com/WWE) that Owens v
 
 ## Where the rivalry sits
 
-WWE framed the match as the talking phase ending and the weapons coming out. The official result is Owens' win; WWE did not, in those posts, announce a rematch stipulation or a Survivor Series pairing tied directly to the finish. RingZine will watch follow-up promos for the next booked chapter.
+Triple H reposted the result, which is as close as those accounts get to a front office stamp. The posts stop at Owens winning a weapons match on SmackDown. They do not name a city for a second fight, and they do not attach the win to a Survivor Series team.
 
 Confirmed terms for now: No Holds Barred, SmackDown, Owens over Punk, per WWE's [result post](https://x.com/WWE).

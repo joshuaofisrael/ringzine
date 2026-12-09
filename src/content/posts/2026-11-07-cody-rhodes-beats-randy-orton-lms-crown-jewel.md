@@ -1,7 +1,7 @@
 ---
 title: Cody Rhodes beats Randy Orton in Last Man Standing at Crown Jewel
 date: '2026-11-07'
-updatedAt: '2026-11-07'
+updatedAt: '2026-12-09'
 category: WWE
 status: confirmed
 summary: WWE said Cody Rhodes defeated Randy Orton in a Last Man Standing match at
@@ -46,6 +46,6 @@ ESPN [reported the same result](https://x.com/espn):
 
 ## What is confirmed
 
-Confirmed from those posts: Last Man Standing rules, Crown Jewel in Saudi Arabia, Rhodes over Orton, with WWE centering the punt kick in its clip. WWE's post did not, in that caption, announce a rematch or Survivor Series pairing tied to the finish. RingZine will watch follow-up promos for the next booked chapter.
+The caption WWE chose is the punt, not a handshake or a next date. ESPN's post is the scoreline: Rhodes is the last man standing, Orton is the one who stayed down, Crown Jewel is the show. Nothing in either caption names a return match. The count of 10 that makes that finish legal is in the [Last Man Standing guide](/articles/2026-10-29-how-a-wwe-last-man-standing-match-ends/).
 
 Primary sources: WWE's punt-kick post and ESPN's Last Man Standing result post (exact post URLs are listed under Sources).

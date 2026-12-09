@@ -2,11 +2,19 @@
 layout: layouts/page.njk
 title: Topics
 seoTitle: "WWE and AEW topic hubs · RingZine"
-summary: Browse RingZine by promotion. The WWE and AEW hubs list results and roster news, each labelled Confirmed or Rumor, with sources on the article.
-updatedAt: 2026-11-12
+summary: The WWE and AEW hubs, and how they differ from the news lists and the archive.
+updatedAt: 2026-12-09
 permalink: /topics/
+hero:
+  src: full-gear-booking-hero
+  alt: "Empty indoor arena with a lit wrestling ring in the center and dark seats in front, with no people or logos"
+  width: 1280
+  height: 720
 ---
-<p>These pages group RingZine coverage by promotion. Every story is labelled Confirmed or Rumor, and the sources live on the article. RingZine is independent and is not affiliated with WWE or AEW.</p>
+<p>The picture is an empty arena made for RingZine, not a photo of either promotion's building.</p>
+<p>There are two promotions on this site, and each one has two front doors. The topic page is the hub. It tells you which guide to open when a finish is doing something a normal pin would not do, and then it lists the stories. The category page is the same stories as a news list, with a shorter brief about how to scan. They are separate on purpose. One answers "what kind of match was that." The other answers "what happened, in order."</p>
+<p>The <a href="{{ '/archive/' | url }}">archive</a> is the third door. It mixes WWE and AEW in one stream, newest first. Use it when you remember a week and not a promotion. Use a hub when you remember the company and not the week. A Royal Rumble question belongs on the WWE hub even if the story you want is six months down the archive. A Continental Classic points question belongs on the AEW hub, because a Dynamite pin and a league point are easy to confuse in a mixed list.</p>
+<p>Every story, on every one of these pages, is labeled Confirmed or Rumor. The sources sit on the article, not on this index. RingZine is independent. It is not affiliated with WWE or AEW, and the hubs are not official sections of either company.</p>
 <ul class="story-list">
 {% for item in site.categories %}
   {% set stories = collections.posts | whereCategory(item.name) %}

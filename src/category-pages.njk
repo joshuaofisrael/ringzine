@@ -6,8 +6,21 @@ pagination:
   addAllPagesToCollections: true
 permalink: "/category/{{ desk.slug }}/"
 layout: layouts/section.njk
-updatedAt: 2026-11-21
+updatedAt: 2026-12-09
 ---
+{% if desk.slug == "wwe" %}
+<div class="prose">
+  <p>This is the WWE news list, newest first. It is a scan, not the guidebook. Use it when you want the week's changes in order: a title, a card, a result, a report. Each story is labeled. Confirmed means the article links a WWE page or a WWE post for the claim. Rumor means it links a named outlet and says the company has not confirmed the item. The headline is not the source. Open the story and use the link in the sentence.</p>
+  <p>You will not get a match video here. RingZine does not embed WWE footage. The substitute is the result in the first lines and the company's own page at the bottom of the article. If the headline names a stipulation and you do not know what would have ended it, stop scanning and read the matching guide on the <a href="{{ '/topics/wwe/' | url }}">WWE desk</a>. Last Man Standing, WarGames, the Elimination Chamber, a battle royal, the Royal Rumble, and Money in the Bank each have their own page because the finishes are not interchangeable. Come back to this list for the name of the winner.</p>
+  <p>Previews are still in the list after the show. That is not an error. The advertised card is a fact, and the wrestled card is a later fact. A preview that says a match is set, followed by a result that says someone else wrestled, is the story of the change. Deleting the preview would hide it. Dates on the cards are publication dates. A recap filed the morning after a Sunday show carries the later date. Last updated moves only when the article itself was edited.</p>
+</div>
+{% elif desk.slug == "aew" %}
+<div class="prose">
+  <p>This is the AEW news list, newest first. Dynamite and Collision weeks get crowded when a tournament is on, because a league match and a title match can air on the same night and look identical in a headline. A pin is not automatically three Continental Classic points. It is three points when the match was a league match and AEW's scoring says a win is 3. If the story does not say "league" or "points," do not add a point in your notes. The rule is on the <a href="{{ '/topics/aew/' | url }}">AEW desk</a>, in the scoring guide. This page is only the sequence.</p>
+  <p>Read the label before you repeat a headline. Confirmed is AEW's own announcement or a result we have tied to a named account of the show and linked. Rumor is a reporter's account the company has not adopted. A line about a signing, a contract length, or a travel detail often lives in that second bucket. The article is supposed to show you the outlet. If you only saw the headline in this list, you have not seen the source yet.</p>
+  <p>Pay per view reports stay next to the television reports. Full Gear, Worlds End, and a random Wednesday are the same kind of page here: what happened, linked. Blood and Guts is a cage stipulation with its own guide, not a points race. If you are building a league table, you want the desk, not this scan. If you are checking whether a title changed on a given date, you want this list, then the article, then AEW's page.</p>
+</div>
+{% endif %}
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}
