@@ -46,32 +46,6 @@ ESPN [reported the same result](https://x.com/espn):
 
 ## What is confirmed
 
-Confirmed from those posts: Last Man Standing rules, Crown Jewel in Saudi Arabia, Rhodes over Orton, with WWE centering the punt kick in its clip. WWE's post did not, in that caption, announce a rematch or Survivor Series pairing tied to the finish. RingZine will watch follow-up promos for the next booked chapter.
+The caption WWE chose is the punt, not a handshake or a next date. ESPN's post is the scoreline: Rhodes is the last man standing, Orton is the one who stayed down, Crown Jewel is the show. Nothing in either caption names a return match. The count of 10 that makes that finish legal is in the [Last Man Standing guide](/articles/2026-10-29-how-a-wwe-last-man-standing-match-ends/).
 
 Primary sources: WWE's punt-kick post and ESPN's Last Man Standing result post (exact post URLs are listed under Sources).
-
-## How the two posts line up
-
-WWE and ESPN both dated their Crown Jewel posts 7 November 2026, and both of them name the same winner. WWE said Cody Rhodes defeated Randy Orton in a Last Man Standing match at Crown Jewel in Riyadh. The caption on the company's post is the punt kick. It tags Rhodes and Orton and says Rhodes just punted him. This article's description places the win after that kick. ESPN's post uses the match name as the result itself: Cody Rhodes is the last man standing, and he beats Randy Orton at Crown Jewel. The hashtag on that ESPN post is the event name, WWECrownJewel.
-
-Put the posts side by side and the overlap is the whole confirmed list. Last Man Standing rules. Crown Jewel in Saudi Arabia. Rhodes over Orton. WWE centering the punt kick in its clip. Riyadh is the city in the opening line, and Saudi Arabia is the country attached to the confirmed result. Same show, written once by city and once by country.
-
-A last man standing match ends with one person still standing. That is the stipulation WWE used, and it is the phrase ESPN led with. Rhodes is that person. Orton is the wrestler he beat. The image WWE chose to publish from the finish is the punt, which is why the company's post reads like a clip caption and ESPN's post reads like a scoreline. Together they give you the winner, the loser, the stipulation, the event, and the finish the promotion wanted people to see.
-
-RingZine's guide to [how a Last Man Standing match ends](/articles/2026-10-29-how-a-wwe-last-man-standing-match-ends/) is the page for the stipulation in general. The result you can cite from 7 November is the pair of posts: Rhodes, Orton, Crown Jewel 2026, Riyadh, punt kick. Wider WWE coverage sits on the [WWE topic page](/topics/wwe/).
-
-## What stays unbooked
-
-The caption stops at the match that just ended. WWE's post did not announce a rematch. It did not name a Survivor Series pairing for Rhodes or for Orton. It did not say a championship changed hands. The post is a finish, published as a finish. RingZine said it would watch follow up promos for the next booked chapter, and that is still the boundary. Until one of those promos exists, the public record from these accounts stops at the punt kick and the last man standing call.
-
-Primary sources stay the two posts named above. One is WWE's punt kick post. The other is ESPN's last man standing result post. Exact URLs are in the source list at the top of this article. Anyone checking the claim can open those posts and find the same winner this story reports.
-
-## Questions the posts actually answer
-
-**Who won the Last Man Standing match at Crown Jewel?**
-
-Cody Rhodes. WWE said he defeated Randy Orton in Riyadh, and ESPN reported the same result, calling Rhodes the last man standing.
-
-**Did WWE's post book a rematch or a Survivor Series pairing?**
-
-No. That caption did not announce a rematch, and it did not announce a Survivor Series pairing tied to the finish.

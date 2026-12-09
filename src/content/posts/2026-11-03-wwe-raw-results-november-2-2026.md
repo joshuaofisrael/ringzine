@@ -1,7 +1,7 @@
 ---
 title: "WWE Raw results, November 2, 2026: Ethan Page wins the Intercontinental title, Cena unveils his Classic"
 date: 2026-11-03
-updatedAt: 2026-12-09
+updatedAt: 2026-11-03
 category: WWE
 status: confirmed
 summary: "Ethan Page beat Chad Gable for the Intercontinental Championship in Brooklyn, John Cena set the John Cena Classic for December 14 and named Cody Rhodes the first entrant, and Cruz Montana sided with The 946 against The Bloodline."
@@ -69,21 +69,3 @@ Roman Reigns opened the show and was interrupted by Undisputed WWE Champion Sami
 ## What's next
 
 Crown Jewel airs Saturday, November 7, with Zayn against Reigns and Morgan against Green, full details in RingZine's [Crown Jewel match card](/articles/2026-10-28-wwe-crown-jewel-2026-match-card/). Every episode is tracked under [WWE Raw](/tags/wwe-raw/), and more coverage is in the [WWE category](/category/wwe/).
-
-## How the Brooklyn results sit together
-
-The title change and the Classic announcement are the two booked facts that travel past this Raw. Ethan Page beat Chad Gable at the Barclays Center. Triple H marked it on X with "An Intercontinental Ego" and a congratulations. WWE's sequence is Gable's Dragon Screw, Ankle Lock and Angle Slam onto the announce table, then Chaos Theory without the bridge, then Page's exposed turnbuckle and Egoplex. It's Page's first title on Raw.
-
-Cena's first Raw since retiring set the John Cena Classic for December 14 at Disney World in Orlando and named Cody Rhodes first, which is Fightful's account. SEScoops adds the unveiled John Cena Classic Championship and Club WWE voting. Randy Orton interrupted to threaten Rhodes ahead of their Last Man Standing match. The finish of that match type is in the [Last Man Standing guide](/articles/2026-10-29-how-a-wwe-last-man-standing-match-ends/).
-
-The labels split on one result only. WWE calls Solo Sikoa against Royce Keys a no contest after The 946 attacked. Fightful records a disqualification win for Sikoa. The other results don't have that split. Morgan pinned Green for the Judgment Day. The Vision beat Penta, Je'Von Evans and Dragon Lee. The show ended with Cruz Montana siding with The 946 against Reigns and Zayn's Helluva Kick, five days before Crown Jewel on November 7. The week is on the [WWE desk](/topics/wwe/).
-
-## Two answers from the results
-
-### Who left with the Intercontinental Championship?
-
-Ethan Page. He beat Chad Gable with the Egoplex after an exposed turnbuckle. WWE calls it his first title on Raw, and Triple H congratulated him on X.
-
-### Where is the John Cena Classic?
-
-December 14 at Disney World in Orlando. Cody Rhodes was the first name invited. Cena unveiled a championship for it, SEScoops says Club WWE voting plays a role, and Orton threatened Rhodes ahead of their Last Man Standing match.

@@ -1,7 +1,7 @@
 ---
 title: "WWE SmackDown results, October 30, 2026: Zayn keeps the WWE title in a No DQ match"
 date: 2026-10-31
-updatedAt: 2026-12-09
+updatedAt: 2026-10-31
 category: WWE
 status: confirmed
 summary: "Sami Zayn beat Trick Williams in a restarted No Disqualification match, Chelsea Green retained against Nikki Bella, and Finn Bálor returned as The Demon to put Gunther through the announce table."
@@ -62,25 +62,3 @@ Danhausen's "very evil experiment" turned out to be Finn Bálor in his Demon per
 - Cargill won after an argument at ringside between Alexa Bliss and the WWE Women's Tag Team Champions distracted Paxley.
 - Fraxiom challenged Damian Priest to a singles match next week, per Fightful.
 - WWE also set [CM Punk vs. Kevin Owens as a No Holds Barred match](/articles/2026-10-31-cm-punk-kevin-owens-no-holds-barred-smackdown-november-6-2026/) for next week.
-
-## Why the main event was run twice
-
-The first finish didn't count. Wrestleview says the referee called for the bell and a disqualification after Johnny Gargano pulled Trick Williams off a pin. General Manager Nick Aldis sent Gargano, Candice LeRae and Lil Yachty away from ringside and ordered the match restarted with no disqualifications. WWE's recap of that second stretch brings in kendo sticks, trash cans and steel chairs. Zayn used the referee as a shield, landed a low blow, and hit Williams with the title belt for the pin. He leaves the Halloween episode in Charleston, West Virginia, still Undisputed WWE Champion, and he goes on to a champion versus champion match with Roman Reigns at Crown Jewel on November 7.
-
-Cody Rhodes opened the show. Fightful reported that he promised to be the last man standing against Randy Orton at that event. [How a Last Man Standing match ends](/articles/2026-10-29-how-a-wwe-last-man-standing-match-ends/) is the finish rule for the match he named.
-
-## The women's title, The Demon, and next week's matches
-
-Chelsea Green kept the WWE Women's Championship against Nikki Bella. Bella hit the Rack Attack, Green's leg was under the ropes, and Green rolled her up moments later. Women's Intercontinental Champion Raquel Rodriguez and Roxanne Perez then attacked Green and Tiffany Stratton. Stratton looked ready to cash in her Money in the Bank contract on Liv Morgan. IYO SKY ran in to even the odds, and the cash in didn't become a match. [How a cash in works](/articles/2026-12-09-how-a-wwe-money-in-the-bank-cash-in-works/) is the paperwork. This show stopped short of using it.
-
-Danhausen's "very evil experiment" turned out to be Finn Bálor in his Demon persona. After Gunther attacked Danhausen, Bálor hit the Coup de Grace off a ladder and sent Gunther through the announce table. WWE says the two have been linked on SmackDown for weeks. The rest of the posted card has Rey Fenix beating Ricky Saints with the Mexican Muscle Buster to keep the AAA World Cruiserweight Championship, and Jade Cargill beating Tatum Paxley after an argument between Alexa Bliss and the WWE Women's Tag Team Champions distracted Paxley. Fraxiom challenged Damian Priest to a singles match next week, per Fightful. WWE also set CM Punk against Kevin Owens in a No Holds Barred match for next week. Other notes from the brand sit on the [WWE](/topics/wwe/) topic page.
-
-## Questions on the Charleston main event
-
-### Why did Nick Aldis restart Zayn versus Williams?
-
-The referee had called a disqualification after Johnny Gargano pulled Williams off a pin. Aldis sent Gargano, Candice LeRae and Lil Yachty away from ringside and restarted the match with no disqualifications. Zayn then won with the title belt.
-
-### Did Chelsea Green drop the WWE Women's Championship?
-
-No. She beat Nikki Bella with a rollup after the Rack Attack, and her leg had been under the ropes on Bella's cover. Stratton looked ready to cash in on Liv Morgan after that, and the cash in didn't happen on this episode.

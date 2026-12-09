@@ -1,7 +1,7 @@
 ---
 title: Roman Reigns and The Bloodline challenge The 946 to WarGames at Survivor Series
 date: '2026-11-10'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-10'
 category: WWE
 status: confirmed
 summary: Raw ended with Jacob Fatu's return, a brawl with The 946 and Roman Reigns
@@ -47,23 +47,3 @@ Raw also confirmed Survivor Series: USA vs Mexico, with Cody Rhodes captaining t
 ## What to watch
 
 WarGames depends on numbers, so the key question now is who fills out each side. The Bloodline showed four alongside Reigns on Monday, while The 946 has five listed members. Expect the next few weeks of Raw to settle the teams and the advantage rules before the event.
-
-## A challenge with a head count attached
-
-Roman Reigns closed Raw by accepting Royce Keys and then naming the match. The WWE World Heavyweight Champion wants The Bloodline against The 946 in WarGames at Survivor Series later this month. Sports Illustrated is the source for that ending.
-
-The path to the microphone is the one the report gives. Reigns came out first, Keys followed, and Keys admitted he had not come alone. The 946 joined him. Reigns said he had not come alone either. Backstage, The Usos, Solo Sikoa and a returning Jacob Fatu were setting fire to the 946 van. They hit the ring, a brawl broke out, and Fatu drove Carmelo Hayes through a table with a splash. The Bloodline stood tall. The 946 retreated. Then came the WarGames call.
-
-That ending answers the warning from earlier. The 946 had attacked Rey Fenix, Big Cass and Chad Gable after their Intercontinental contender match, and Keys said the same would happen to Reigns' family unless Reigns met him and acknowledged him. Reigns met him, and the family was there. Stadium Rant lists five in The 946: Keys, Carmelo Hayes, Cruz Montana, Lucien Price and Bronco Nima. The Bloodline showed four alongside Reigns, the two Usos plus Sikoa and Fatu. This article already says the sides aren't finished. WarGames depends on numbers, and the next weeks of Raw are where the teams and the advantage rules get settled. The [WarGames guide](/articles/2026-11-04-how-a-wargames-match-works/) is the match explainer. Monday's story is the challenge.
-
-The same show set the rest of the Survivor Series picture that Raw confirmed. Cody Rhodes captains USA opposite Rey Mysterio. CM Punk asked to join Team USA and was accepted. Mysterio recruited Penta. Becky Lynch's Women's World Championship challenge to Liv Morgan, after she and IYO SKY beat Raquel Rodriguez and Roxanne Perez, was made official by Adam Pearce. The [WWE desk](/topics/wwe/) has the build from here.
-
-## Two answers from Monday's ending
-
-### What did Reigns accept?
-
-Keys' challenge. He answered by calling for The Bloodline against The 946 in WarGames at Survivor Series. Fatu had driven Hayes through a table, and the backstage shot showed the 946 van being set on fire.
-
-### Who was shown with each group?
-
-Stadium Rant lists Keys, Hayes, Cruz Montana, Lucien Price and Bronco Nima in The 946. With Reigns, the group was The Usos, Solo Sikoa and Jacob Fatu. The finished teams and the advantage rules are still what later Raws have to settle.

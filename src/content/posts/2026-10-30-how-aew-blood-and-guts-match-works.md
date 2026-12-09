@@ -2,7 +2,7 @@
 title: "How an AEW Blood and Guts match works"
 date: 2026-10-30
 publishAt: "2026-10-30T15:00:00Z"
-updatedAt: 2026-12-09
+updatedAt: 2026-11-20
 category: AEW
 status: confirmed
 label: analysis
@@ -53,21 +53,3 @@ That date has passed. The November 4 Dynamite aired, and RingZine's [ratings sto
 [A WWE Last Man Standing match](/articles/2026-10-29-how-a-wwe-last-man-standing-match-ends/) is a different test. One person fails a referee's count of 10, and the published rules do not require a cage. Blood and Guts needs the submission or the surrender, from the 2020 announcement, after everyone is inside. More AEW reporting is on the [AEW desk](/topics/aew/).
 
 Checked 20 November 2026 against the Cageside rules report and AEW's October 21 results page.
-
-## After the date on the booking
-
-This closer stays with the booking and with the limit RingZine put on the page. The 2020 announcement is already above, rechecked against the Cageside report on 20 November 2026.
-
-The men's match on the calendar comes from AEW's October 21 Dynamite results. The Don Callis Family accepted Blood and Guts for November 4, 2026 in Jacksonville. RingZine's Dynamite recap holds that booking. The date has passed and the show aired. The ratings story is where Tony Khan and F4W/WON's comments on the television audience are written. That audience report is not a match result, and this page doesn't treat it as one.
-
-Anyone looking for who won those bouts will not get a name here. RingZine has not published a match result, and this explainer will not guess one. The check line names the Cageside rules report and the October 21 results page. That's a rules check and a booking check. Later reporting lives on the [AEW desk](/topics/aew/). The other match pages already linked from here are different matches. They don't add a Jacksonville result.
-
-## Two limits already printed here
-
-### Does this page name a November 4 winner?
-
-No. It says the Dynamite aired, and it says RingZine has not published a match result for those bouts. It will not guess one. The ratings story is about the television audience.
-
-### Which group accepted the men's match?
-
-The Don Callis Family, for November 4, 2026 in Jacksonville, according to AEW's October 21 Dynamite results.

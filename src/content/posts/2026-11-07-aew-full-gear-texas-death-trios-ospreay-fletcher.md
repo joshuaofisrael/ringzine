@@ -1,7 +1,7 @@
 ---
 title: AEW Full Gear upgrades trios title match to Texas Death rules
 date: '2026-11-07'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-07'
 category: AEW
 status: confirmed
 summary: AEW confirmed on Dynamite that Hangman Page, Bandido and Brody King will
@@ -48,25 +48,3 @@ POST Wrestling’s updated checklist also lists Will Ospreay defending the AEW W
 ## What “Texas Death” changes
 
 A Texas Death stipulation typically means the match continues past pinfalls or submissions until a fighter cannot answer a referee’s count, increasing the expected violence and finish logic versus a standard trios title match. AEW’s Dynamite confirmation is the sourcing for the rule set; exact house rules will be those AEW states on the broadcast and PLE graphic.
-
-## Who asked for the rule change
-
-AEW upgraded the World Trios Championship match at Full Gear to Texas Death rules, and POST Wrestling's account has two people pushing for it. Swerve Strickland campaigned for Texas Death against the champions, Hangman Adam Page and Brodido. Then a prior show changed the ask on the other side. Strickland kidnapped Bandido, bloodied him, and took his mask. After that, Bandido pushed for the same stipulation. AEW made Texas Death official after Wednesday's Dynamite.
-
-The teams in the official match are spelled out. Hangman Page, Bandido and Brody King defend the AEW World Trios Championships against Swerve Strickland, Austin Creed and Kofi. Fightful's matching report calls the bout a Texas Deathmatch and places it on the 14 November card in Phoenix. POST Wrestling's champions line also says Hangman Adam Page and Brodido. The official match line names Page, Bandido and Brody King. Same titles, two ways of listing the champions' side.
-
-## The rest of the Phoenix list
-
-POST Wrestling's updated checklist is wider than the trios bout. Will Ospreay defends the AEW World Championship against Kyle Fletcher. Mercedes Moné versus Marina Shafir for the Women's World title was already reported, and RingZine's earlier piece on that match still stands. This update is about the trios stipulation and the card shape around Ospreay and Fletcher. There is also an Anarchy in the Arena bout between The Cut and a Death Riders and Conglomeration coalition, plus tag title matches for the Young Bucks and for Alex Windsor and Jamie Hayter.
-
-A Texas Death stipulation, as this report already sets out, typically means the match continues past pinfalls or submissions until a fighter cannot answer a referee's count. That changes the finish logic from a standard trios title match, and it raises the violence people should expect. The source for using the rule at Full Gear is AEW's confirmation on Dynamite. Exact house rules will be the ones AEW states on the broadcast and on the PLE graphic. The [AEW topic page](/topics/aew/) is the stack of Full Gear notes around this one.
-
-## Two answers on the trios match
-
-**Who is in the Texas Death trios match, and when is it?**
-
-Hangman Page, Bandido and Brody King defend the AEW World Trios Championships against Swerve Strickland, Austin Creed and Kofi. Fightful places the Texas Deathmatch on the 14 November show in Phoenix.
-
-**What does Texas Death change about how the match can end?**
-
-It typically continues past pinfalls or submissions until a fighter cannot answer a referee's count. AEW confirmed that rule set on Dynamite. The exact house rules will be whatever AEW states on the broadcast and the PLE graphic.

@@ -3,7 +3,7 @@ title: "Ethan Page Wins Intercontinental Title From Chad Gable on November 2 Raw
 description: "Ethan Page captured the Intercontinental Championship from Chad Gable during Monday Night Raw after a hard-fought title match in Brooklyn."
 summary: "Ethan Page captured the Intercontinental Championship from Chad Gable during Monday Night Raw after a hard-fought title match in Brooklyn."
 date: 2026-11-03
-updatedAt: 2026-12-09
+updatedAt: 2026-11-03
 category: WWE
 status: confirmed
 tags:
@@ -49,5 +49,3 @@ There is also a notable difference between a match outcome and the storyline int
 For viewers who missed Raw, the critical points are the limb-targeting match structure, Gable's unsuccessful attempt to capitalise on Chaos Theory, and Page's opportunistic finish. Those details explain how the title changed hands without inventing backstage reasons or attributing private intentions to the performers. They also distinguish this championship story from the separate faction and event announcements elsewhere on the show.
 
 As of November 3, the verified development is Page's title win over Gable on November 2. WWE has not used the cited result to establish a long-term reign, a challenger list or the direction of the next Intercontinental Championship programme. Those questions remain open until the promotion makes further announcements.
-
-WWE's cited results still stop at that Brooklyn win: the Egoplex after the exposed turnbuckle, and Page's first title on Raw. A rematch and the next direction of the title stay off that page.

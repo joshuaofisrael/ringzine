@@ -1,7 +1,7 @@
 ---
 title: 'AEW Full Gear 2026: Ospreay retains against Fletcher, then MJF returns and attacks him'
 date: '2026-11-15T14:05:00.000Z'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-15T14:05:00.000Z'
 category: AEW
 status: confirmed
 summary: Will Ospreay kept the AEW World Championship in a 41 minute main event in Phoenix before a masked MJF ambushed him and held up his own title belt. AEW says MJF will speak on Dynamite in Denver on Wednesday.
@@ -57,25 +57,3 @@ AEW later [said on X](https://x.com/AEW/status/2121868573115076882) that fans wi
 ## What it means
 
 Yahoo Sports notes that Andrade still holds a guaranteed world title match, but suggests the way the show ended points to MJF as Ospreay's next challenger. The Continental Classic also begins on Wednesday's Dynamite, according to AEW.
-
-## After the pin in Phoenix
-
-Will Ospreay is still AEW World Champion after beating Kyle Fletcher in the Full Gear main event at the Mortgage Matchup Center in Phoenix. AEW confirmed it on X just after the show. Yahoo Sports timed the match at 41 minutes. That's the only duration in these reports.
-
-AEW's results keep the ending in a straight line. Fletcher kicked out of several of Ospreay's biggest moves. Ospreay hit consecutive Hidden Blades and finished with a Tiger Driver '91 for the pin. Yahoo Sports says the win seemingly closes the rivalry between the former friends, at least for now. The pin is the result. The hedge is about the feud, and the next segment is why that hedge is there.
-
-Ospreay celebrated with United Empire. Andrade El Ídolo raised his arm while holding a contract for a world title match. A figure dressed in black attacked Ospreay from behind and revealed himself as MJF. AEW's results say he stood on Ospreay's championship belt, held up his own title, and left through the crowd. AEW posted "MJF IS BACK!"
-
-The next thing AEW announced is a chance to hear him. Fans will hear from MJF on Dynamite, Wednesday 18 November, in Denver, at 8pm Eastern on TBS and HBO Max. The post added that he had held up his One True Championship. Yahoo Sports notes that Andrade still holds a guaranteed world title match, and suggests the ending points to MJF as Ospreay's next challenger. Andrade showed a contract. MJF showed a belt and stood on Ospreay's. This article leaves both as what the show presented. It doesn't print a signed rematch.
-
-The Continental Classic begins on that Wednesday Dynamite, AEW says. How those points work is in the [Continental Classic scoring guide](/articles/2026-12-09-how-the-aew-continental-classic-is-scored/). More from the show is on the [AEW desk](/topics/aew/).
-
-## Full Gear, two facts
-
-### Did Fletcher win the AEW World Championship?
-
-No. Ospreay pinned him with a Tiger Driver '91 after consecutive Hidden Blades. Yahoo Sports timed the match at 41 minutes. Fletcher kicked out of several of Ospreay's biggest moves first.
-
-### When does MJF speak?
-
-On Dynamite, Wednesday 18 November, in Denver, at 8pm Eastern on TBS and HBO Max. After the match he stood on Ospreay's belt, held up his own title, and left through the crowd. AEW said fans will hear from him on that show.

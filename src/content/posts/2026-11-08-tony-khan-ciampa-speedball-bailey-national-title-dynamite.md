@@ -2,7 +2,7 @@
 title: Tony Khan books Ciampa vs Speedball Bailey for the AEW National title on 11
   November
 date: '2026-11-08'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-08'
 category: AEW
 status: confirmed
 summary: Tony Khan announced Tommaso Ciampa will defend the AEW National Championship
@@ -65,27 +65,3 @@ AEW said the 11 November show is a special three-hour #AEWDynamite/#AEWCollision
 Khan framed the match as Andrade's United Empire stablemate trying to win the belt back straight away. AEW has not said, in these posts, whether Andrade will be at ringside or whether the winner gets a Full Gear defence.
 
 Confirmed terms for now: Ciampa defends the National title against Speedball Bailey on Wednesday 11 November, per Khan's announcement.
-
-## What Khan put in writing
-
-Tony Khan's post is the booking, and it is specific. The AEW National Title match is Tommaso Ciampa against Speedball Bailey, this Wednesday. Khan wrote that Ciampa had won the title from Andrade el Idolo that night, and that Bailey, the former champion's teammate, wants to bring the belt back to United Empire. The announcement came hours after the Collision win. Saturday night is the title change. Wednesday is the first defence.
-
-AEW on TV described the Collision main event in match terms. Ciampa "found a way to secure a pin" on Andrade El Idolo to take the championship. POST Wrestling reported that result as well. The Wednesday match sits on top of that pin. Khan's quote names the stable, the belt, and the day. The title change story linked higher up in this article is the longer account of how Ciampa won it. This piece is the defence that was added afterward.
-
-The show around the match has a clock and a channel. AEW said 11 November is a special three hour Dynamite and Collision broadcast, live at 8/7c on TBS and HBO Max. Khan has also pointed fans to Full Gear the following Saturday. The posts are doing two calendar jobs at once: a National title match on Wednesday, and Full Gear the Saturday after that.
-
-## What Wednesday does not settle
-
-Khan framed Bailey's goal. These posts leave two practical questions untouched. AEW has not said whether Andrade will be at ringside. AEW has not said whether the winner gets a Full Gear defence. Both would change how you watch Wednesday, and neither is in the announcements this article is using.
-
-What is on the record can be stated cleanly. Ciampa defends the National title against Speedball Bailey on Wednesday 11 November. That is Khan's announcement. The three hour start time on TBS and HBO Max is AEW's. The Full Gear pointer is Khan's too. Ringside plans and a later defence are outside those posts. The [AEW topic page](/topics/aew/) is where the surrounding shows are filed.
-
-## Two answers on the defence
-
-**When is Ciampa's first National title defence, and against whom?**
-
-Wednesday 11 November, against Speedball Bailey, on the special three hour Dynamite and Collision show at 8/7c on TBS and HBO Max. Khan announced it hours after Ciampa pinned Andrade El Idolo on Collision.
-
-**Has AEW said Andrade will be at ringside, or that the winner goes to Full Gear?**
-
-No. These posts do not say whether Andrade will be at ringside, and they do not say whether the winner gets a Full Gear defence.

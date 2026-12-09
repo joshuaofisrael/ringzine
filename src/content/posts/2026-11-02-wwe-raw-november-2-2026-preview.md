@@ -1,7 +1,7 @@
 ---
 title: "WWE Raw preview, November 2, 2026: card and how to watch on Netflix"
 date: 2026-11-02
-updatedAt: 2026-12-09
+updatedAt: 2026-11-02
 category: WWE
 status: confirmed
 summary: "WWE goes to Brooklyn for the final Raw before Crown Jewel, with Chad Gable defending the Intercontinental Championship against Ethan Page and John Cena back on the show for a special announcement."
@@ -72,19 +72,3 @@ Raw streams live on Netflix at a special start time of 6 p.m. Eastern and 3 p.m.
 ## What's next
 
 Crown Jewel airs Saturday, November 7, with Zayn defending the Undisputed WWE Championship against Reigns and the World Tag Team Championship on the line, full details in RingZine's [Crown Jewel match card](/articles/2026-10-28-wwe-crown-jewel-2026-match-card/). RingZine will post full Raw results after tonight's show, and keeps every [WWE Raw](/tags/wwe-raw/) episode tracked alongside [Netflix](/tags/netflix/) scheduling notes. More coverage is in the [WWE category](/category/wwe/).
-
-## Brooklyn before Saturday
-
-The November 2 Raw is the last one before Crown Jewel, and WWE's event listing puts it at the Barclays Center in Brooklyn with John Cena and Roman Reigns both booked. The start time is early because WWE tapes SmackDown right after Raw. Fightful and Netflix both put the Netflix stream at 6 p.m. Eastern and 3 p.m. Pacific. That earlier slot is there to clear room for the SmackDown taping.
-
-The six person tag is the Crown Jewel tune up on the announced card. Penta, Je'Von Evans and Dragon Lee face The Vision, which is Austin Theory, Bron Breakker and Bronson Reed. At Crown Jewel, Breakker and Reed are set to defend the World Tag Team Championship against Penta and Evans. Penta is also listed as the men's Money in the Bank winner, alongside Oba Femi, Women's World Champion Liv Morgan, Sol Ruca and Dominik Mysterio. [How a Money in the Bank cash in works](/articles/2026-12-09-how-a-wwe-money-in-the-bank-cash-in-works/) is the separate explainer for that contract. Chad Gable defends the Intercontinental Championship against Ethan Page on the same card. Solo Sikoa meets Royce Keys, and WWE has not announced any stipulation beyond a straight singles match. The [WWE topic page](/topics/wwe/) holds the rest of the go home stretch.
-
-## Two answers before the show
-
-**What is the special start time for the November 2 Raw?**
-
-6 p.m. Eastern and 3 p.m. Pacific, live on Netflix from the Barclays Center. The earlier slot clears room for WWE to tape SmackDown once Raw wraps.
-
-**What is John Cena booked to do, and has the subject been revealed?**
-
-He is set to make a special announcement, in his first Raw appearance since his retirement. WWE and Netflix both use that phrase, and neither source has revealed the subject. Roman Reigns is separately booked to address Sami Zayn ahead of their champion versus champion match at Crown Jewel on Saturday, November 7.

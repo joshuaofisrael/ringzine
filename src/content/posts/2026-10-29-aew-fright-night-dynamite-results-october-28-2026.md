@@ -2,7 +2,7 @@
 title: "AEW Fright Night Dynamite results, October 28, 2026: Aminata wins the TBS title"
 date: 2026-10-29
 publishAt: "2026-10-29T11:00:00Z"
-updatedAt: 2026-12-09
+updatedAt: 2026-10-29
 category: AEW
 status: confirmed
 summary: "Queen Aminata beat Persephone for the TBS Championship, Darby Allin kept the TNT Championship against Josh Alexander, and the Motor City Machine Guns took Match 3 from FTR."
@@ -49,19 +49,3 @@ sources:
 Aminata closed the show as champion. Allin's TNT reign continues into Blood and Guts, which [AEW's Fright Night preview](https://www.allelitewrestling.com/post/aew-fright-night-dynamite-preview-october-28-2026) dated as November 4 in Jacksonville. The preview is the card RingZine posted before the show, in the [Fright Night preview](/articles/2026-10-28-aew-fright-night-dynamite-october-28-2026-preview/).
 
 The Machine Guns lead the best of five series by two wins to one. FTR had tied it on the October 24 Collision. AEW also posted a Collision card and the Full Gear world title match during this show.
-
-## What those wins set next
-
-Aminata's TBS win still counts after Britt Baker hit her with the title belt. Off With Her Head got the pin, AEW called it her first gold, and the women's locker room came out to celebrate. Allin kept the TNT Championship, said he wants Blood and Guts, and stood there while Steven Borden, in a clown mask, said he will team with the Young Bucks at that match. AEW's preview dated Blood and Guts as November 4 in Jacksonville. The rules page is the [Blood and Guts guide](/articles/2026-10-30-how-aew-blood-and-guts-match-works/).
-
-The Machine Guns lead the best of five by two wins to one after Shelley pinned Dax Harwood. One more win takes the series. FTR had tied it on the October 24 Collision, and the handshake didn't end the night. Stokely threw powder and FTR attacked. Fletcher's win is the one AEW tied to a new world title match. He called for Will Ospreay at Full Gear, and Tony Khan made it official. The show was Fright Night Dynamite from Chaifetz Arena in St. Louis on TBS and HBO Max. Sports Illustrated lists the same six winners. More from the week is on the [AEW desk](/topics/aew/).
-
-## Two answers from St. Louis
-
-### How did Aminata win the TBS title?
-
-She pinned Persephone with Off With Her Head after Baker hit her with the belt. AEW called it her first AEW gold, and members of the women's locker room came out to celebrate.
-
-### Is the best of five series over?
-
-No. The Machine Guns lead by two wins to one. AEW said one more win takes it. FTR had tied the series on the October 24 Collision.

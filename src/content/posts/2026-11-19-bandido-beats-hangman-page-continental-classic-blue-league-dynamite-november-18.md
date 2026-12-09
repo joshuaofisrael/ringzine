@@ -1,7 +1,7 @@
 ---
 title: Bandido beats his own trios partner Hangman Page with the 21 Plex to open the Continental Classic Blue League
 date: '2026-11-19T14:10:00.000Z'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-19T14:10:00.000Z'
 category: AEW
 status: confirmed
 summary: The ROH World Champion took the first three points in the Blue League on Wednesday's Dynamite in Denver, countering the Buckshot Lariat before landing the 21 Plex. Page, bleeding again from his Full Gear wound, eventually shook his hand.
@@ -53,23 +53,3 @@ After the match Page at first brushed off Bandido's offer of a handshake. Sports
 In the Gold League, Orange Cassidy beat Jon Moxley and Nick Wayne beat Mike Bailey, according to Sports Illustrated. Elsewhere on the show Queen Aminata kept the TBS Championship in a four way match against AZM, Maya World and Mina Shirakawa, and Samoa Joe beat Jack Perry.
 
 For who is in each block, see our guide to the [2026 Continental Classic Gold and Blue League fields](/articles/2026-11-17-aew-continental-classic-2026-gold-blue-league-fields/).
-
-## Three points, then the handshake
-
-Bandido opened the Continental Classic Blue League by beating his own trios partner. Sports Illustrated says the ROH World Champion pinned Hangman Adam Page with the 21 Plex on Wednesday 18 November and earned three points. That puts him first on the board. Fightful says the match headlined Dynamite from the Mission Ballroom in Denver, Colorado.
-
-Slam Wrestling describes back and forth between the former Trios champions, including a dive to the floor from Bandido and a powerbomb from Page for a near fall. Sports Illustrated has the closing chain. Bandido countered the Buckshot Lariat and tried a rollup. Page kicked out at two. A knee strike in the style of a GTS set up the 21 Plex. A near fall, a kickout, then the pin that was worth three points.
-
-The handshake is a separate beat. Page brushed it off at first. Sports Illustrated says both men then knelt and bowed their heads before they shook hands as the show went off the air. The broadcast went off on that shake.
-
-Gold League results from the same show sit next to the opener. Orange Cassidy beat Jon Moxley, and Nick Wayne beat Mike Bailey. This article records those wins beside Bandido's three points. How a Continental Classic result is scored is in the [scoring guide](/articles/2026-12-09-how-the-aew-continental-classic-is-scored/). Queen Aminata also kept the TBS Championship in a four way against AZM, Maya World and Mina Shirakawa, and Samoa Joe beat Jack Perry. Those two results are on the recap, and they aren't league matches. The Denver show is filed with the other AEW notes on the [AEW desk](/topics/aew/).
-
-## Denver, two answers
-
-### How many points did the pin earn?
-
-Three. Sports Illustrated says the 21 Plex over Page put Bandido first in the Blue League. The match headlined the Mission Ballroom show.
-
-### Did the handshake happen?
-
-Yes, after Page brushed it off. Both men knelt and bowed their heads, then shook hands as Dynamite went off the air.

@@ -1,7 +1,7 @@
 ---
 title: Kevin Owens finally beat GUNTHER, and then Sami Zayn ruined his night with one kick
 date: '2026-11-21T14:05:00.000Z'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-21T14:05:00.000Z'
 category: WWE
 summary: On the 20 November SmackDown, Kevin Owens beat GUNTHER after Finn Bálor's low blow, then Sami Zayn blindsided him with a Helluva Kick. Jade Cargill also beat Charlotte Flair to earn a WarGames advantage.
 description: On the 20 November SmackDown, Kevin Owens beat GUNTHER after Finn Bálor's low blow, then Sami Zayn blindsided him with a Helluva Kick. Jade Cargill also beat Charlotte Flair to earn a WarGames advantage.
@@ -50,25 +50,3 @@ WWE did not say on its results page whether the win earns Owens a title match. F
 - **The War Raiders def. Bakusai.** Haku's arrival distracted Kyoki, and The MFTs attacked both teams afterwards.
 - **Trick Williams def. Damian Priest by disqualification** after Priest hit his knee with the ring bell. Our [Team USA story](/articles/2026-11-21-team-usa-fifth-member-trick-williams-knee-damian-priest-duggan-cody-rhodes-raw-reveal/) covers what that means for Survivor Series.
 - **Rey Fenix def. Kit Wilson** in a non-title match with the Mexican Muscle Buster.
-
-## The pin and the kick are two moments
-
-Kevin Owens beat GUNTHER, and Sami Zayn still closed the show. WWE's results keep those moments apart. GUNTHER blocked Owens's Swanton Bomb with his knees up and, in what WWE calls an echo from last week, shoved Owens into the referee as Owens went for the Stunner. Candice LeRae and Johnny Gargano tried to distract him. It backfired. Owens hit a Pop Up Powerbomb on Gargano.
-
-Finn Bálor then kicked GUNTHER below the belt. WWE says that let Owens hit the Stunner and get the win. After the bell, Zayn blindsided Owens with a Helluva Kick. Fightful posted that Zayn laid him out to close the show, and asked when Owens gets the title shot. WWE's own post quoted "I didn't ask for any of this!" and said Zayn leaves Owens with a painful message. The results page doesn't say the win earns a title match. Fightful's question shows a title shot is where fans expect this to go. That expectation still isn't a line on the results page.
-
-## The rest of the Friday card
-
-Jade Cargill beat Charlotte Flair in a WarGames Advantage Match. She pulled the padding off the second turnbuckle, shoved Flair into it, and got the pin. That advantage belongs to a WarGames match, the type explained in [how a WarGames match works](/articles/2026-11-04-how-a-wargames-match-works/). The War Raiders beat Bakusai. Haku showed up and drew Kyoki's attention, and The MFTs went after both teams once that match ended. Trick Williams beat Damian Priest by disqualification after Priest hit Williams's knee with the ring bell. The Team USA story already linked from this page carries that result forward. Rey Fenix beat Kit Wilson in a non title match with the Mexican Muscle Buster.
-
-So the television card around the main event is a WarGames advantage, a tag win that spilled into an attack, a disqualification, and a non title win for Fenix. None of those results is a title match for Owens. [WWE](/topics/wwe/) Friday notes continue on the topic page.
-
-## Questions from the Friday results
-
-### How did Owens beat GUNTHER?
-
-WWE says Bálor kicked GUNTHER below the belt, which let Owens hit the Stunner for the win. Before that, GUNTHER blocked the Swanton Bomb and shoved Owens into the referee, and Owens hit Gargano with a Pop Up Powerbomb after LeRae and Gargano tried to distract him.
-
-### What did Cargill get from beating Charlotte Flair?
-
-A WarGames advantage. She won the WarGames Advantage Match by pulling the padding off the second turnbuckle and getting the pin. WWE's results page doesn't say Owens's win over GUNTHER earned him a title shot.

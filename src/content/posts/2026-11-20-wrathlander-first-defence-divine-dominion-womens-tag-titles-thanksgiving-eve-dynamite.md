@@ -1,7 +1,7 @@
 ---
 title: Divine Dominion say WrathLander have never beaten them, and they get the chance to prove it for the titles on Thanksgiving Eve
 date: '2026-11-20T14:10:00.000Z'
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-20T14:10:00.000Z'
 category: AEW
 status: confirmed
 summary: New AEW Women's World Tag Team Champions Harley Cameron and Kris Statlander will make their first defence against former champions Megan Bayne and Lena Kross on the Thanksgiving Eve Dynamite in Omaha next Wednesday.
@@ -47,25 +47,3 @@ For WrathLander, a clean win would end that talk quickly. For Divine Dominion, i
 The Observer says Dynamite comes from Omaha, Nebraska, next Wednesday, and also features the first ever singles match between Andrade El Idolo and Kyle Fletcher. Several Continental Classic matches are expected to be added, with the tournament already under way as covered in our [Blue League opener report](/articles/2026-11-19-bandido-beats-hangman-page-continental-classic-blue-league-dynamite-november-18/). The full tournament fields are in our [Continental Classic guide](/articles/2026-11-17-aew-continental-classic-2026-gold-blue-league-fields/).
 
 Dynamite airs at 8pm Eastern on TBS and HBO Max, AEW says.
-
-## A first defence built on one claim
-
-The celebration was short because the challenge was already public. On Thursday night AEW posted that Divine Dominion say WrathLander have never beaten them outright, and that the new champions accepted the match for next Wednesday. That post confirms a Women's World Tag Team Title match on the Thanksgiving Eve Dynamite.
-
-The names are set. Harley Cameron and Kris Statlander wrestle as WrathLander. Megan Bayne and Lena Kross wrestle as Divine Dominion. The Wrestling Observer calls this WrathLander's first defence since they won the titles, and it calls Divine Dominion the former champions. The match was set up in a backstage segment on Wednesday's show, then confirmed by the Thursday post. The television segment and the social post are the two steps this article has for how the defence got made.
-
-The claim is the personal part. "Have never beaten them outright" is Divine Dominion's line, quoted by AEW. This article reads that line as the champions taking the belts without pinning the team that's coming back. Bayne and Kross get an argument that the title change didn't settle the match between the teams. A win for WrathLander would answer the post. A win for Divine Dominion would be a fast route back to the titles they lost. Either result is still ahead. The post only confirms that the match was accepted.
-
-The rest of the Omaha show is only partly named. The Observer says Dynamite comes from Omaha, Nebraska, next Wednesday, and that it also features the first ever singles match between Andrade El Idolo and Kyle Fletcher. "First ever" here means these reports present that singles match as their first one. Several Continental Classic matches are expected to be added, with the tournament already under way. How those league matches are scored is in the [Continental Classic scoring guide](/articles/2026-12-09-how-the-aew-continental-classic-is-scored/). The air time AEW gives is 8 pm Eastern, on TBS and HBO Max.
-
-If the tournament bouts land as expected, Wednesday carries a first title defence, a first singles match, and league matches that still need to be named. The defence is the match this page can treat as confirmed, because AEW posted the acceptance. The Continental Classic bouts are described as expected, and they stay in that category until a later post names them. More of the week is on the [AEW desk](/topics/aew/).
-
-## Questions on the Thanksgiving Eve title match
-
-**Who is defending, and against whom?**
-
-Harley Cameron and Kris Statlander, WrathLander, defend the AEW Women's World Tag Team Championship against Megan Bayne and Lena Kross, Divine Dominion. The Observer says it's WrathLander's first defence, and that Divine Dominion are the former champions. AEW's Thursday post says the new champions accepted.
-
-**What else is named for that Dynamite, and where is it?**
-
-It's the Thanksgiving Eve show from Omaha, Nebraska, next Wednesday, at 8 pm Eastern on TBS and HBO Max. Andrade El Idolo meets Kyle Fletcher in a first ever singles match. Several Continental Classic matches are expected to be added. The title match itself came out of a backstage segment on Wednesday's show.

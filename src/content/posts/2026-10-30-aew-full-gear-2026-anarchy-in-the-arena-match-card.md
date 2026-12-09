@@ -1,7 +1,7 @@
 ---
 title: "AEW Full Gear 2026 adds Anarchy in the Arena: Death Riders vs. The Cut"
 date: 2026-10-30
-updatedAt: '2026-12-09'
+updatedAt: '2026-11-11T19:15:00.000Z'
 category: AEW
 status: confirmed
 summary: "Jon Moxley challenged The Cut to Anarchy in the Arena at Full Gear on Fright Night Dynamite. Here is the Full Gear card so far for November 14 in Phoenix."
@@ -58,21 +58,3 @@ This list combines AEW's Dynamite results with the card [compiled by SEScoops](h
 ## Still unsettled
 
 Swerve Strickland wants the trios match turned into a Texas Death Match, and Creed and Kofi said on Dynamite they did not want that stipulation, AEW reported. No change has been made official. More on how Ospreay vs. Fletcher was booked is in our [Full Gear booking story](/articles/2026-10-29-aew-full-gear-and-collision-bookings-october-28-2026/). AEW later scheduled a [three-hour Dynamite and Collision as the last stop before Full Gear](/articles/2026-11-11-aew-three-hour-dynamite-collision-full-gear/).
-
-## The groups are named, and the lineups aren't
-
-Anarchy in the Arena at Full Gear is a confirmed pairing of groups. It isn't yet a confirmed list of wrestlers. Jon Moxley issued the challenge on Fright Night Dynamite after The Cut beat him and Daniel Garcia in the opening tag. Jay White pinned Garcia with the Blade Runner after Clark Connors ran in. The groups brawled after the bell. Moxley took a microphone and called for "Anarchy in the Arena" at Full Gear. Later, The Cut ambushed the Death Riders again. In that storyline segment, White hit Claudio Castagnoli with a Blade Runner on the exposed floor. Those are the people the results actually show in the build. Wrestling Online says the team lineups for the Full Gear match haven't been announced. Death Riders versus The Cut is the match. The individual names for November 14 are still unposted.
-
-The match type has a short definition on this page. It's a no disqualification brawl between two teams. It can spill all over the building. It ends by pinfall or submission. Wrestling Online notes that every previous edition since 2022 was at Double or Nothing, so this is the first time the match moves to Full Gear. The Death Riders also took part in last year's version. Full Gear itself is Saturday, November 14, at the Mortgage Matchup Center in Phoenix, Arizona, live on pay per view.
-
-The rest of the card, from AEW's Dynamite results and the SEScoops list, sits beside that brawl. Will Ospreay defends the AEW World Championship against Kyle Fletcher. The Young Bucks defend the AEW World Tag Team Championship against Mark Davis and Jake Doyle. Hangman Page, Brody King, and Bandido defend the AEW World Trios Championship against Swerve Strickland, Austin Creed, and Kofi. The Brawling Birds defend the AEW Women's World Tag Team Championship against Harley Cameron and Kris Statlander. Swerve wants the trios match turned into a Texas Death Match. Creed and Kofi said on Dynamite they didn't want that stipulation. No change has been made official, so the trios title match stays as posted. More of the build is on the [AEW desk](/topics/aew/).
-
-## Questions on this Anarchy booking
-
-**How does Anarchy in the Arena end, and where is this edition?**
-
-It's a no disqualification brawl between two teams. It can spill all over the building, and it ends by pinfall or submission. This one is Death Riders versus The Cut at Full Gear on Saturday, November 14, at the Mortgage Matchup Center in Phoenix, live on pay per view. Editions since 2022 were at Double or Nothing, and the Death Riders were in last year's match.
-
-**Are the teams' lineups final, and is the trios match a Texas Death Match?**
-
-The lineups aren't announced. The match is Death Riders versus The Cut, after White pinned Garcia with the Blade Runner and later hit Castagnoli with a Blade Runner on the exposed floor in a storyline segment. The trios title match is still Page, King, and Bandido against Strickland, Creed, and Kofi. Swerve wants a Texas Death Match. Creed and Kofi said they didn't, and no change is official.
