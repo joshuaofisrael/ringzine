@@ -1,7 +1,7 @@
 ---
 title: WWE president Nick Khan names Oba Femi the company's next big thing, and credits The Undertaker for finding him
 date: '2026-11-19T17:00:00.000Z'
-updatedAt: '2026-11-19T17:00:00.000Z'
+updatedAt: '2026-12-09'
 category: WWE
 status: confirmed
 summary: Khan says WWE stopped looking for the next John Cena and started recruiting college athletes. The Undertaker's campus visits brought in Femi, a former University of Alabama shot putter Khan says looks like no wrestler before him.
@@ -57,3 +57,23 @@ That is how Femi arrived, in Khan's telling. "So one of our big superstars now i
 Khan did not talk about any title plans or specific matches for Femi. What he gave was a public endorsement from the executive who runs WWE's business side. Follow more on our [Oba Femi page](/tags/oba-femi/).
 
 Analysis: it is rare for a company president to name one wrestler as the future in public. Whatever creative has planned, Femi now carries the label from the very top.
+
+## An executive's pick, without a match attached
+
+Khan said this on a business podcast, not on a wrestling show. He was on Bloomberg's The Deal with Jason Kelly and Alex Rodriguez at the Screentime conference. Ringside News is the report for that setting. PWInsider published a fuller transcript and says the conversation also covered WWE's media rights and TKO's wider plans. The Femi line Fightful posted is the part this article is built on. "He's sort of our next big thing, if you will, and again, there's never been a wrestler who's looked or felt like him."
+
+The recruiting story around that line uses the rough dates he chose, and they stay rough because he kept them rough. About six years ago, coming out of COVID, WWE shifted from mainly mining the independent scene to college athletics as well. He pointed to Roman Reigns at Georgia Tech, Big E at the University of Iowa, and The Rock at the University of Miami. Those are football players who came WWE's way, in his telling. Then WWE widened the net beyond football. Khan said the company sent The Undertaker onto campuses to talk to male and female athletes, track and field included. The pitch he described was simple. If the Olympics or the modern Wheaties box didn't happen, come this way.
+
+Femi is the example Khan gives for that pitch. In Khan's telling, Femi was a shot putter at the University of Alabama five years ago. When Undertaker went to speak to them, he saw a big athlete, a strong athlete. Khan added that Femi grew up in Nigeria, didn't play American football as a kid, and had a raw athletic skill set that could easily translate to WWE. The line about John Cena is the frame for why that path matters to him. "The next one never looks like the last one." And, "There's no next John Cena. He's one of one." Femi, in that frame, isn't offered as a copy of a previous star. He's the wrestler Khan says hasn't looked or felt like anyone before him.
+
+The praise doesn't include a booking. Khan didn't talk about any title plans or specific matches for Femi. What he gave is a public endorsement from the executive who runs WWE's business side. The note already on this page is that it's rare for a company president to name one wrestler as the future in public, and that Femi now carries that label from the top, whatever creative has planned. The [WWE desk](/topics/wwe/) has the rest of the company's public comments and results.
+
+## Questions on what Khan actually said
+
+**Did Nick Khan name a title match for Oba Femi?**
+
+He didn't. He called Femi the next big thing and said there's never been a wrestler who's looked or felt like him. He didn't talk about title plans or specific matches. The comments were on Bloomberg's The Deal with Jason Kelly and Alex Rodriguez at the Screentime conference.
+
+**How does Khan say Femi got to WWE?**
+
+Khan says The Undertaker saw him on a campus visit. Femi was a shot putter at the University of Alabama five years ago. He grew up in Nigeria and didn't play American football as a kid. Khan ties that visit to a shift about six years ago, coming out of COVID, from the independent scene toward college athletes, including track and field, after pointing to Reigns, Big E, and The Rock as football examples.

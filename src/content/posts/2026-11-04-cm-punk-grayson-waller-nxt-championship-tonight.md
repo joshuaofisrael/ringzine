@@ -3,7 +3,7 @@ title: "CM Punk Challenges Grayson Waller for NXT Championship Tonight as WWE Lo
 description: "CM Punk returns to an NXT ring tonight for the first time in more than 16 years, challenging Grayson Waller for the NXT Championship on a special Wednesday..."
 summary: "CM Punk returns to an NXT ring tonight for the first time in more than 16 years, challenging Grayson Waller for the NXT Championship on a special Wednesday..."
 date: 2026-11-04
-updatedAt: 2026-11-04
+updatedAt: 2026-12-09
 category: WWE
 status: confirmed
 tags:
@@ -67,3 +67,19 @@ WWE has also announced several other attractions for the broadcast. Cena is sche
 The Dusty Rhodes Tag Team Classic final will feature Romeo Moreno and Noam Dar against Hank Walker and Tank Ledger. Cody Rhodes is scheduled to attend and present the trophy to the winners. Elsewhere, Chad Gable, Rey Fenix and Dragon Lee will team against The Vanity Project, whose members Jackson Drake, Brad Baylor and Ricky Smokes hold NXT championships.
 
 Those matches and appearances give the episode several focal points, but Punk's championship opportunity remains its defining attraction. Waller arrives as the reigning champion after Halloween Havoc; Punk arrives as the challenger returning to NXT competition after a lengthy absence. WWE has confirmed the match, and the result will be decided on tonight's broadcast.
+
+## Booked for Wednesday, with the result still open
+
+Grayson Waller goes in as NXT Champion because he beat Tony D'Angelo at Halloween Havoc on October 31. POST Wrestling says Waller used a weapon after the referee had been knocked down, then finished D'Angelo, so the title stayed with him for this challenge. The bout with CM Punk is official because NXT General Manager Robert Stone made it so after Danhausen introduced Punk's video message. WWE's preview confirms the match on The CW and doesn't name a winner. Punk's return is his first match in an NXT ring in more than 16 years.
+
+The episode sits on Wednesday, not the usual Tuesday, because of The CW's US midterm election coverage, which also puts NXT on the same night as AEW Dynamite's [Blood and Guts](/articles/2026-10-30-how-aew-blood-and-guts-match-works/). John Cena is scheduled after his Monday Night Raw appearance. Kelani Jordan defends the NXT Women's Championship, and the opponent still hasn't been named, after she retained against Wren Sinclair at Halloween Havoc. The Dusty Rhodes Tag Team Classic final is Romeo Moreno and Noam Dar against Hank Walker and Tank Ledger, with Cody Rhodes there to present the trophy. Chad Gable, Rey Fenix and Dragon Lee meet The Vanity Project, Jackson Drake, Brad Baylor and Ricky Smokes, who hold NXT championships. Those are the other focal points. Punk against Waller is the one the preview treats as the defining attraction. More [WWE](/topics/wwe/) Wednesday notes live on the topic page.
+
+## Questions ahead of the CW broadcast
+
+### Who is NXT Champion for the Punk match?
+
+Grayson Waller. He kept the title against Tony D'Angelo at Halloween Havoc on October 31, and Robert Stone made Punk's challenge official after the video message Danhausen introduced. The show airs live on The CW.
+
+### Has WWE announced who wins?
+
+No. The preview confirms the match and leaves the result to the broadcast. Jordan's challenger is also still unnamed. The tag final already names both teams: Romeo Moreno and Noam Dar against Hank Walker and Tank Ledger.

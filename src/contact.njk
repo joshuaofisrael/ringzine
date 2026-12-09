@@ -1,11 +1,19 @@
 ---
 layout: layouts/page.njk
 title: Contact Us
-summary: Send a message to RingZine. No street address is published.
+summary: Send a correction, a tip with a public link, or a question about a picture. No street address and no phone number are published.
+updatedAt: 2026-12-09
 permalink: /contact/
 formAction: "https://formsubmit.co"
+hero:
+  src: last-man-standing-hero
+  alt: "Close view of red ring ropes meeting a plain black turnbuckle pad, with an empty white mat and no people, logos, or text"
+  width: 1280
+  height: 720
 ---
-<p>Send a message to {{ site.name }}. We do not publish a street address.</p>
+<p>The picture is an empty ring corner made for RingZine. It is not a photo of a reader event, and it is not an office.</p>
+<p>Send a message to {{ site.name }}. We do not publish a street address, and we do not publish a phone number. The form is the only channel. There is no mailing list to join, and there is no account to sign in to.</p>
+<p>We do not promise a reply by a certain day. If we need to answer, the reply goes to the email address you typed. If the note is a correction and the public source checks out, the change shows up on the article, which is the useful outcome even if you never get a personal note back.</p>
 <form id="contact-form" class="contact-form" action="{{ site.contactFormEndpoint }}" method="post" accept-charset="UTF-8">
   <input type="hidden" name="_subject" value="RingZine message">
   <input type="hidden" name="_captcha" value="false">
@@ -62,3 +70,13 @@ formAction: "https://formsubmit.co"
   <li>Tips: documents or pages a reader can open, not a claim with nowhere to check it.</li>
   <li>Replies go to the email address you entered. There is no account and no mailing list on this site.</li>
 </ul>
+<h2>What the form cannot do</h2>
+<p>It will not book a ticket, change a seat, or reach a wrestler. RingZine does not sell shows and does not pass fan mail to WWE or AEW. A message that asks us to tell a performer something will be ignored, not forwarded. The promotions have their own sites for that.</p>
+<p>It is also the wrong place for a prediction, a fantasy booking, or a request that we "cover this wrestler more." Coverage follows what the companies ran and what a named outlet reported. The <a href="{{ '/editorial-policy/' | url }}">editorial policy</a> is the rule. A preference is not a source.</p>
+<h2>Corrections, in the order that works</h2>
+<p>The note that gets a fact changed has three parts. The article URL, so we open the right page and not a similarly headlined one. The sentence, quoted, so we are not guessing which clause you mean. A link to a public page that shows the better fact. A WWE or AEW results page is the strongest correction for a finish. A named outlet's article is the right correction for a rumor we misquoted. "I was there" is not something we can link, so we cannot use it as the sole basis for changing a result the company has in print.</p>
+<p>The policy for what the updated page looks like is on <a href="{{ '/corrections/' | url }}">Corrections</a>. The original date stays. Last updated moves. A note says what was wrong.</p>
+<h2>Pictures and permission</h2>
+<p>If a picture on an article looks like a real person or a real event, say so. It should not. Our images are made for the site and labeled on the <a href="{{ '/image-policy/' | url }}">image policy</a> page. If you are asking to reuse a RingZine article, the <a href="{{ '/copyright/' | url }}">copyright page</a> says you may link and briefly quote with credit. Full articles are not free to republish. Ask here if you want something beyond that, and do not assume silence is a yes.</p>
+<h2>What happens to the message</h2>
+<p>The form sends your name, email address, and message through FormSubmit so they can be read and, if needed, answered. They are not sold, and they are not added to a newsletter, because there isn't one. The <a href="{{ '/privacy/' | url }}">privacy policy</a> is the longer version. Please do not include a password, a payment card, or anyone's home address. We do not need them, and we do not want them sitting in an email.</p>

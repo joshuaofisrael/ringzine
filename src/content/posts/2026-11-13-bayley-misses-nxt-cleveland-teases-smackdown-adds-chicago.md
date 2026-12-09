@@ -1,7 +1,7 @@
 ---
 title: Bayley pulls out of tonight's NXT Cleveland show and hints at a SmackDown appearance
 date: '2026-11-13T13:35:00.000Z'
-updatedAt: '2026-11-13T13:35:00.000Z'
+updatedAt: '2026-12-09'
 category: WWE
 status: confirmed
 summary: Bayley said she will miss the NXT live event at the Agora Theatre on 13 November because she has business to handle, adding a SmackDown logo to her post. She is still booked for NXT Detroit and now NXT Chicago.
@@ -41,3 +41,23 @@ The [Wrestling Observer](https://www.f4wonline.com/news/nxt/bayley-announces-cha
 ## Why SmackDown
 
 Fightful says Bayley has aligned with Charlotte Flair, Tatum Paxley and Alexa Bliss in their fight with Jade Cargill, B-Fab, Michin and Fatal Influence. WWE has not announced Bayley for tonight's show, so the logo is a hint rather than a booking. John Cena and Tiffany Stratton lead the advertised card; see our [SmackDown preview](/articles/2026-11-12-smackdown-november-13-2026-preview-john-cena-tiffany-stratton/).
+
+## Three dates, and one logo
+
+Bayley told Cleveland she won't be at the Agora Theatre. The post went up on Thursday. Fightful quotes her line that she has "some business to handle." The same post carried a SmackDown logo. Fightful reads that logo as a point toward Friday's SmackDown. A logo in her note is not a match listing from WWE.
+
+The Wrestling Observer says the note was an Instagram story, and it confirms the other two dates. Saturday 14 November in Detroit stays on the schedule. Sunday 15 November in Chicago is the date that was added. Friday 13 November in Cleveland is the one she dropped. A Saturday match in Detroit would be her first in NXT since a three day tour in May. That's the only earlier NXT run the report mentions, so the Detroit date is the return to NXT after that tour.
+
+Fightful supplies the names next to the logo. Bayley has aligned with Charlotte Flair, Tatum Paxley and Alexa Bliss, and Fightful names the other side of that fight as well. That's the storyline sitting beside the hint. WWE has not announced Bayley for Friday's show, so the logo stays a hint. John Cena and Tiffany Stratton lead the card that is actually advertised. The quoted reason is the business she has to handle. Neither report adds a second explanation of that line.
+
+Read the two reports together and the weekend is easy to keep straight. Cleveland is off. Detroit is on. Chicago is on. SmackDown is a logo sitting next to the alliance Fightful describes, with Flair, Paxley and Bliss on Bayley's side. Related WWE notes are on the [WWE desk](/topics/wwe/).
+
+## The Thursday note, answered
+
+### Which NXT dates are still hers?
+
+Detroit on Saturday 14 November, and Chicago on Sunday 15 November. Chicago is the new date. Cleveland on Friday 13 November, at the Agora Theatre, is the show she said she'll miss. A Detroit match would be her first NXT match since the three day tour in May.
+
+### Did WWE book her for SmackDown?
+
+No. Fightful says WWE has not announced her. The SmackDown logo is a hint. Cena and Stratton lead the advertised card. Detroit and Chicago are the NXT dates the Observer still has her on.

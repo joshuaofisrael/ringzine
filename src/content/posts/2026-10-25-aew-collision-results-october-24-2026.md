@@ -1,7 +1,7 @@
 ---
 title: "AEW Collision results, October 24, 2026: FTR tie the series, women's Blood and Guts made"
 date: 2026-10-25
-updatedAt: '2026-11-11T19:15:00.000Z'
+updatedAt: '2026-12-09'
 category: AEW
 status: confirmed
 summary: "FTR beat the Motor City Machine Guns to tie their Best of 5 series, Jay White beat Kyle O'Reilly, and AEW confirmed a women's Blood and Guts match for November 4."
@@ -54,3 +54,23 @@ AEW lists these matches for Fright Night Dynamite in St. Louis, [per the recap](
 - Best of 5, Match 3: FTR vs. the Motor City Machine Guns
 
 The series was later tied 2-2, and Tony Khan booked [Best of 5 Match 5 for Dynamite](/articles/2026-11-11-tony-khan-books-ftr-mcmg-best-of-5-decider/).
+
+## What the North Carolina recap connects
+
+Collision from North Carolina, in AEW's results, tied a series, gave the main event to Jay White, and booked women's Blood and Guts. FTR beat the Motor City Machine Guns to make the Best of 5 series one win each. Jay White beat Kyle O'Reilly. Women's Blood and Guts was confirmed for November 4 in Jacksonville.
+
+The series pin has a specific shape. Cash Wheeler sat down on an Alex Shelley victory roll while Stokely held Shelley's arm, and Wheeler grabbed the rope out of the referee's view. That's why the series moved to one win apiece. The same recap listed Fright Night Dynamite in St. Louis with Match 3, plus Persephone against Queen Aminata for the TBS Championship and Darby Allin against Josh Alexander for the TNT Championship. A later line on this page says the series was afterwards level with two wins each, and that Tony Khan booked Match 5.
+
+White's alliance is named The Cut, the Bang Bang Gang and The Dogs together. He said they want Jon Moxley's AEW Continental Championship, beat O'Reilly with a second Blade Runner, and then, after Cassidy's accidental Orange Punch on Moxley, hit Cassidy with the Blade Runner when White had ducked. The title sentence and the hits are one post match scene.
+
+The Blood and Guts booking follows the attack on Willow Nightingale and Wrathlander by Divine Dominion and Triangle of Madness. AEW confirmed Nightingale, Wrathlander and The Brawling Birds against those two teams on November 4. The [Blood and Guts guide](/articles/2026-10-30-how-aew-blood-and-guts-match-works/) is the rules page. This recap is the booking. The [AEW desk](/topics/aew/) has the shows around it.
+
+## Two answers from the recap
+
+### How did FTR tie the series?
+
+They beat the Motor City Machine Guns in Match 2. Wheeler sat on Shelley's victory roll while Stokely held the arm and Wheeler grabbed the rope, out of the referee's view. Each side had one win.
+
+### Who is in women's Blood and Guts?
+
+Willow Nightingale, Wrathlander and The Brawling Birds against Triangle of Madness and Divine Dominion, on November 4 in Jacksonville.

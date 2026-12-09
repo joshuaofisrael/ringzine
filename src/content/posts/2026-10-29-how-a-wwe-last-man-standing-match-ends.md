@@ -2,7 +2,7 @@
 title: "How a WWE Last Man Standing match ends"
 date: 2026-10-29
 publishAt: "2026-10-29T19:00:00Z"
-updatedAt: 2026-11-20
+updatedAt: 2026-12-09
 category: WWE
 status: confirmed
 label: analysis
@@ -70,3 +70,7 @@ The finish is the same test as the older matches above. A pin or a submission wo
 A [WarGames match](/articles/2026-11-04-how-a-wargames-match-works/) is a team match inside a cage, with staggered entries, and WWE's version can end on a pinfall. [AEW's Blood and Guts](/articles/2026-10-30-how-aew-blood-and-guts-match-works/) ends only when someone submits or surrenders. Last Man Standing is usually two people. The published rules do not require a cage. The referee's count of 10 is the whole finish. More WWE reporting is on the [WWE desk](/topics/wwe/).
 
 Checked 20 November 2026 against the WWE pages linked above.
+
+## The shows named on the linked pages
+
+The WWE pages linked above are the record for the finishes this explainer uses. They name Shawn Michaels and Triple H at Royal Rumble 2004, Undertaker and Batista at Backlash 2007, Randy Orton and CM Punk at Extreme Rules 2011, John Cena and Ryback at Extreme Rules 2013, and Cody Rhodes against Randy Orton at Crown Jewel 2026. RingZine rechecked those pages on 20 November 2026.

@@ -5,7 +5,22 @@ layout: layouts/base.njk
   <header class="page-head">
     <p class="page-kicker">{% set iconName = "bolt" %}{% include "partials/section-icon.njk" %} RingZine</p>
     <h1>{{ title }}</h1>
+    {% if updatedAt %}
+    <p class="last-updated">Last updated <time datetime="{{ updatedAt | isoDate }}">{{ updatedAt | displayDate }}</time></p>
+    {% endif %}
   </header>
+  {% if hero and hero.src %}
+  <figure class="story-figure">
+    {% set srcBase = hero.src %}
+    {% set imageAlt = hero.alt %}
+    {% set imageWidth = hero.width %}
+    {% set imageHeight = hero.height %}
+    {% set imageLoading = "eager" %}
+    {% set imagePriority = "high" %}
+    {% include "partials/picture.njk" %}
+    {% include "partials/image-policy-caption.njk" %}
+  </figure>
+  {% endif %}
   <div class="prose">
     {{ content | safe }}
   </div>

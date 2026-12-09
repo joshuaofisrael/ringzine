@@ -1,7 +1,7 @@
 ---
 title: 'SmackDown results 13 November: women''s WarGames teams set, Rey Fénix joins Team Mexico, Cena invites Charlotte'
 date: '2026-11-14T13:55:00.000Z'
-updatedAt: '2026-11-14T13:55:00.000Z'
+updatedAt: '2026-12-09'
 category: WWE
 status: confirmed
 summary: Charlotte Flair's team will face Fatal Influence, Jade Cargill and Michin inside WarGames at Survivor Series, John Cena added Charlotte and Fatal Influence to his Classic, and Gunther beat Finn Bálor.
@@ -73,3 +73,27 @@ John Cena returned to invite Charlotte to the John Cena Classic, which WWE marke
 - **Tiffany Stratton and Chelsea Green:** the new WWE Women's Champion hit her former friend with a cheap shot, according to WWE.com.
 
 Fights Around The World says Survivor Series: WarGames is two weeks away in Houston. Our [Thursday preview](/articles/2026-11-12-smackdown-november-13-2026-preview-john-cena-tiffany-stratton/) has the earlier build.
+
+## How the WarGames challenge started
+
+Friday's SmackDown made the women's WarGames match official, and the path to it was Charlotte Flair's bout with Women's United States Champion Jacy Jayne. There was no title on the line. WWE.com says the match broke down into a brawl involving everyone on both sides, plus B Fab, before Charlotte's group laid down the WarGames challenge. Fights Around The World reports that Charlotte got the pinfall amid the chaos outside the ring.
+
+WWE's match page names the teams that came out of that brawl. Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley and Bayley will face Fatal Influence, Jade Cargill and Michin inside WarGames. Triple H's post after the show said the odds were evened and the teams were set. The stipulation has its own page, [how a WarGames match works](/articles/2026-11-04-how-a-wargames-match-works/). The lineup in the sentence above is the one this SmackDown locked for Survivor Series.
+
+## A Classic, a team, and the undercard
+
+John Cena used the same show to add names to the John Cena Classic. He invited Charlotte, which WWE marked with a welcome post, and WWE also posted that he has invited Fatal Influence. Away from the women's match, WWE announced Rey Fénix as the newest addition to Team Mexico. Fights Around The World describes that Survivor Series match as a traditional five on five elimination bout between Team Mexico and Team USA.
+
+The undercard results stay specific. Gunther beat Finn Bálor after pushing him into the referee, landing a low blow while the official was dazed, and finishing with the Powerbomb. Erik and Ivar of The War Raiders attacked during The MFTs' title defence against Shinsuke Nakamura and Kyoki, ended the match early, and assaulted both teams. Damian Priest beat Axiom and then hit Nathan Frazer with South of Heaven after the bell. Kevin Owens confronted Undisputed WWE Champion Sami Zayn to demand a title match, and Johnny Gargano took a Stunner when he stepped between them. Tiffany Stratton, the new WWE Women's Champion, hit her former friend Chelsea Green with a cheap shot.
+
+Fights Around The World says Survivor Series: WarGames is two weeks away in Houston. The Thursday preview linked above has the earlier build, and the [WWE topic page](/topics/wwe/) carries it forward from this Friday.
+
+## Two answers from Friday
+
+**Who is in the women's WarGames match?**
+
+Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley and Bayley face Fatal Influence, Jade Cargill and Michin. Triple H posted that the odds were evened and the teams were set.
+
+**Who joined Team Mexico on this SmackDown?**
+
+Rey Fénix. WWE announced him as the newest addition. The Survivor Series match is described as a traditional five on five elimination bout between Team Mexico and Team USA.

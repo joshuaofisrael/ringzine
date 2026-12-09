@@ -1,7 +1,7 @@
 ---
 title: Team USA lost two fifth-man options in one night, and Cody Rhodes says he will reveal the last one on Raw
 date: '2026-11-21T14:00:00.000Z'
-updatedAt: '2026-11-21T14:00:00.000Z'
+updatedAt: '2026-12-09'
 category: WWE
 summary: On the 20 November SmackDown, "Hacksaw" Jim Duggan backed out of joining Team USA and Damian Priest hurt Trick Williams's knee with the ring bell, which WWE says takes him out of Survivor Series. Cody Rhodes will reveal the final member on Monday's Raw.
 description: On the 20 November SmackDown, "Hacksaw" Jim Duggan backed out of joining Team USA and Damian Priest hurt Trick Williams's knee with the ring bell, which WWE says takes him out of Survivor Series. Cody Rhodes will reveal the final member on Monday's Raw.
@@ -53,3 +53,25 @@ WWE's video summary goes further, saying the attack is "taking Trick out of Surv
 Rhodes is due to name the final member on Monday's Raw, 23 November. With Duggan out and Williams hurt, the pick could be a surprise. That fits Rhodes's "How bad do you want to win?" line to Punk.
 
 The same SmackDown ended with Sami Zayn laying out Kevin Owens. Our [SmackDown main event report](/articles/2026-11-21-smackdown-kevin-owens-beats-gunther-sami-zayn-helluva-kick-november-20/) has the details.
+
+## Duggan sees Team Mexico and steps away
+
+Team USA spent Friday's SmackDown looking for a fifth member, and the search got smaller before the show ended. Cody Rhodes and CM Punk were the ones trying to fill the spot. WWE says "Hacksaw" Jim Duggan and Trick Williams entered the discussion. Duggan did not last in it. Fightful's recap says he appeared and backed out of being the fifth member of Team USA after seeing Team Mexico.
+
+The same Fightful post says Rhodes ended up getting a fifth team member. Rhodes told Punk, "How bad do you want to win?" Neither WWE nor Fightful has said who that person is. The line is public. The name is not. A question aimed at Punk can sit there without the posts identifying Punk, or anyone else, as the pick. What the posts do confirm is that Rhodes says he has someone, and that he is due to unveil that person on Raw.
+
+## A name still missing on Monday
+
+Trick Williams was the other name in the discussion, and he is the United States Champion. He faced Damian Priest in a non title match. WWE says that just as the match got going, Priest blasted Williams's knee with the ring bell. Williams won by disqualification. Priest kept attacking. WWE's video summary says the attack is taking Trick out of Survivor Series. WWE has not given an update on the knee, so the video line stays the storyline these results support, and it is the latest line they contain.
+
+Rhodes is due to name the final member on Monday's Raw, 23 November. Duggan has backed out. WWE's summary takes Williams out of Survivor Series. The reveal can be a surprise, which fits the "How bad do you want to win?" line Rhodes gave Punk. The same SmackDown ended with Sami Zayn laying out Kevin Owens. The main event report linked above has that segment. The rest of the Survivor Series build is on the [WWE topic page](/topics/wwe/).
+
+## Two answers on the fifth spot
+
+**Has anyone named Team USA's fifth member?**
+
+Not in these posts. Rhodes says he has a fifth member and will reveal that person on Raw on 23 November. Duggan backed out after seeing Team Mexico. Neither WWE nor Fightful has said who the pick is.
+
+**What did WWE say about Trick Williams and Survivor Series?**
+
+Williams won a non title match against Damian Priest by disqualification after Priest blasted his knee with the ring bell. WWE's video summary says that attack takes Trick out of Survivor Series. WWE has not given a further update.
