@@ -21,6 +21,8 @@ layout: layouts/base.njk
     <p class="dek">{{ summary }}</p>
     {% endif %}
     <p class="last-updated">Last updated <time datetime="{{ (updatedAt or page.date) | isoDate }}">{{ (updatedAt or page.date) | displayDate }}</time></p>
+    {% set titleHubStory = { data: { title: title, summary: summary, description: description, tags: tags } } | isTitleStory %}
+    {% include "partials/championships-link.njk" %}
   </header>
   {% if disclaimer == "health" %}
   <p class="article-disclaimer" role="note">This is not health or medical advice. It is a report. A decision about your own health belongs with a qualified clinician.</p>

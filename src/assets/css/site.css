@@ -2192,6 +2192,100 @@ a.figure-ai {
   .data-picks { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
+.championships-page { padding-bottom: 2.5rem; }
+.champ-now,
+.champ-catchup,
+.champ-changes,
+.champ-timeline,
+.champ-coverage { margin: 2rem 0; }
+.champ-now-grid,
+.champ-change-grid {
+  display: grid;
+  gap: 1rem;
+}
+.champ-card,
+.champ-change-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1rem 1.1rem 1.15rem;
+  box-shadow: var(--lift);
+}
+.champ-kicker {
+  margin: 0 0 0.35rem;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.champ-holder {
+  margin: 0.2rem 0 0.6rem;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+.champ-days { font-family: var(--sans); font-weight: 700; }
+.champ-source { font-size: 0.95rem; color: var(--muted); }
+.champ-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: end;
+  margin: 0.8rem 0;
+}
+.champ-filter label {
+  flex: 1 0 100%;
+  font-family: var(--sans);
+  font-weight: 700;
+}
+.champ-filter input,
+.champ-filter button,
+.champ-share {
+  font: inherit;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+}
+.champ-filter button,
+.champ-share {
+  background: var(--header);
+  color: var(--header-text);
+  border-color: var(--header);
+  cursor: pointer;
+}
+.champ-filter-status { color: var(--muted); }
+.champ-event-list { padding-left: 1.2rem; }
+.champ-event-list li { margin: 0 0 1rem; }
+.champ-share-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+.champ-callout,
+.home-champ-link {
+  margin: 0.85rem 0 0;
+  font-family: var(--sans);
+}
+.champ-change-card:target,
+.champ-card:target {
+  outline: 3px solid var(--link);
+  outline-offset: 3px;
+}
+
+.champ-card,
+.champ-change-card,
+.champ-timeline { scroll-margin-top: 1.25rem; }
+
+@media (min-width: 720px) {
+  .champ-now-grid,
+  .champ-change-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .status-label{display:inline-block;font:700 .8rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:.35rem .6rem;border-radius:4px;margin-right:.5rem}
 .status-confirmed{background:#145C38;color:#fff}
 .status-rumor{background:#8A3B00;color:#fff}

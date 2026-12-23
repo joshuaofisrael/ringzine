@@ -12,6 +12,7 @@ layout: layouts/section.njk
 {% set stories = collections.posts | whereCategory(desk.name) %}
 {% set emptyNote = "No story has been published in " ~ desk.name ~ " yet." %}
 {% include "partials/story-list.njk" %}
+<p>Title holders and dated reigns are tracked on the <a href="{{ '/championships/' | url }}">championships hub</a>.</p>
 <nav class="related" aria-label="Other desks">
   <h2>Other desks</h2>
   <ul>
