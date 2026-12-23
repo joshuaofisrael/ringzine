@@ -1,0 +1,158 @@
+---
+layout: layouts/base.njk
+title: Championships
+seoTitle: Championship timelines and current title holders
+summary: Current WWE and AEW world title holders, dated reigns, confirmed defenses, and recent title changes, with sources.
+description: Current holders of the Undisputed WWE Championship, World Heavyweight Championship, AEW World Championship, and WWE Women's Championship, with dated reigns and confirmed defenses.
+updatedAt: 2026-12-23
+permalink: /championships/
+kind: championships
+---
+<article class="page championships-page">
+  <header class="page-head">
+    <p class="page-kicker">{% set iconName = "bolt" %}{% include "partials/section-icon.njk" %} RingZine</p>
+    <h1>Championships</h1>
+    <p class="dek">Who holds the four major titles, how long the current reign has lasted, which defenses are confirmed, and which title changes still matter. Figures below are counted through <time datetime="{{ championships.asOf }}">{{ championships.asOf | displayDate }}</time>.</p>
+  </header>
+
+  <div class="prose">
+    <p>This page tracks the Undisputed WWE Championship, the World Heavyweight Championship, the AEW World Championship, and the WWE Women's Championship. Each line is tied to an official WWE or AEW page, and RingZine stories are linked where we already covered the result. We do not copy official tables, video, or artwork.</p>
+  </div>
+
+  <section class="champ-now" aria-labelledby="now-heading">
+    <h2 id="now-heading">Who holds the titles now</h2>
+    <div class="champ-now-grid">
+      {% for belt in championships.belts %}
+      <article class="champ-card" id="{{ belt.id }}">
+        <p class="champ-kicker">{{ belt.promotion }}</p>
+        <h3><a href="#timeline-{{ belt.id }}">{{ belt.name }}</a></h3>
+        <p class="champ-holder">{{ belt.current.holder }}</p>
+        <p>Reign started <time datetime="{{ belt.current.reignStart }}">{{ belt.current.reignStartLabel }}</time> at {{ belt.current.event }}.</p>
+        <p class="champ-days"><span data-reign-start="{{ belt.current.reignStart }}">{{ belt.current.daysHeld }}</span> days as of this update.</p>
+        <p>{{ belt.current.how }}</p>
+        <p>{{ belt.current.note }}</p>
+        <p class="champ-source">Source: <a href="{{ belt.historyUrl }}">{{ belt.promotion }} title history</a></p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="champ-catchup" aria-labelledby="catchup-heading">
+    <h2 id="catchup-heading">Catch me up since a date</h2>
+    <p>Pick a date to hide older timeline lines and title change cards. The full record stays on the page if you skip this step.</p>
+    <div class="champ-filter" data-champ-filter>
+      <label for="champ-since">Show events on or after</label>
+      <input id="champ-since" name="since" type="date" min="2026-01-01" max="2026-12-23" value="">
+      <button type="button" data-champ-apply>Update the list</button>
+      <button type="button" data-champ-reset>Show every date</button>
+    </div>
+    <p class="champ-filter-status" data-champ-status role="status">Showing every dated event on this page.</p>
+    <noscript>
+      <p>The date filter needs JavaScript. The full timelines and title change cards below are still readable without it.</p>
+    </noscript>
+  </section>
+
+  <section class="champ-changes" aria-labelledby="changes-heading">
+    <h2 id="changes-heading">Recent title changes</h2>
+    <p>Each card is a shareable summary. The link on the card opens this page at that change.</p>
+    <div class="champ-change-grid">
+      {% for change in championships.titleChanges %}
+      <article class="champ-change-card" id="{{ change.id }}" data-event-date="{{ change.date }}">
+        <p class="champ-kicker">{{ change.belt }}</p>
+        <h3>{{ change.winner }}{% if change.previous %} after {{ change.previous }}{% endif %}</h3>
+        <p><time datetime="{{ change.date }}">{{ change.date | displayDate }}</time> · {{ change.event }}</p>
+        <p>{{ change.summary }}</p>
+        <p class="champ-source">Source: <a href="{{ change.source.url }}">{{ change.source.title }}</a>{% if change.ringzine %} · <a href="{{ change.ringzine | url }}">RingZine report</a>{% endif %}</p>
+        <p class="champ-share-row">
+          <a href="#{{ change.id }}">Link to this card</a>
+          <button type="button" class="champ-share" data-share-card="{{ change.id }}" data-share-text="{{ change.summary }} RingZine: https://ringzine.com/championships/#{{ change.id }}">Share this change</button>
+        </p>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% for belt in championships.belts %}
+  <section class="champ-timeline" id="timeline-{{ belt.id }}" aria-labelledby="timeline-heading-{{ belt.id }}">
+    <h2 id="timeline-heading-{{ belt.id }}">{{ belt.name }} timeline</h2>
+    <p>{{ belt.current.holder }} has held the title since {{ belt.current.reignStartLabel }}. Confirmed defenses from this reign are listed first, then earlier 2026 reigns from the official history.</p>
+
+    <h3>Confirmed defenses in the current reign</h3>
+    {% if belt.defenses.length %}
+    <ol class="champ-event-list">
+      {% for defense in belt.defenses %}
+      <li data-event-date="{{ defense.date }}">
+        <p><time datetime="{{ defense.date }}">{{ defense.date | displayDate }}</time> · {{ defense.event }}</p>
+        <p><strong>{{ belt.current.holder }} kept the title against {{ defense.opponent }}.</strong> {{ defense.result }}</p>
+        <p class="champ-source">Source: <a href="{{ defense.source.url }}">{{ defense.source.title }}</a>{% if defense.ringzine %} · <a href="{{ defense.ringzine | url }}">RingZine report</a>{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    {% else %}
+    <p>No successful defense is on the official record yet for this reign.</p>
+    {% endif %}
+
+    {% if belt.previousDefenses and belt.previousDefenses.length %}
+    <h3>Confirmed defenses from the previous reign</h3>
+    <ol class="champ-event-list">
+      {% for defense in belt.previousDefenses %}
+      <li data-event-date="{{ defense.date }}">
+        <p><time datetime="{{ defense.date }}">{{ defense.date | displayDate }}</time> · {{ defense.event }}</p>
+        <p><strong>{{ defense.holder }} kept the title against {{ defense.opponent }}.</strong> {{ defense.result }}</p>
+        <p class="champ-source">Source: <a href="{{ defense.source.url }}">{{ defense.source.title }}</a>{% if defense.ringzine %} · <a href="{{ defense.ringzine | url }}">RingZine report</a>{% endif %}</p>
+      </li>
+      {% endfor %}
+    </ol>
+    {% endif %}
+
+    <h3>Dated reigns</h3>
+    <ol class="champ-event-list">
+      {% for reign in belt.reigns %}
+      <li data-event-date="{{ reign.start }}">
+        <p>
+          <time datetime="{{ reign.start }}">{{ reign.start | displayDate }}</time>
+          {% if reign.end %} to <time datetime="{{ reign.end }}">{{ reign.end | displayDate }}</time>{% else %} to present{% endif %}
+          · {{ reign.event }}
+        </p>
+        <p><strong>{{ reign.holder }}</strong>{% if reign.days %} held the title for {{ reign.days }} days.{% elif not reign.end %} is the current champion.{% endif %} {{ reign.detail }}</p>
+        <p class="champ-source">Source: <a href="{{ reign.source.url }}">{{ reign.source.title }}</a></p>
+      </li>
+      {% endfor %}
+    </ol>
+    <p>Win that started the current reign: <a href="{{ belt.winSource.url }}">{{ belt.winSource.title }}</a>.</p>
+  </section>
+  {% endfor %}
+
+  <section class="champ-coverage" aria-labelledby="coverage-heading">
+    <h2 id="coverage-heading">RingZine coverage</h2>
+    {% set stories = collections.publishedPosts | titleStoryList(8) %}
+    {% if stories.length %}
+    <ul class="story-list">
+      {% for post in stories %}
+      <li class="story-card">
+        <article>
+          <div class="story-card-body">
+            <p class="story-kicker">
+              <a class="chip" href="{{ ('/topics/' ~ (post.data.category | categorySlug) ~ '/') | url }}">{{ post.data.category }}</a>
+              <time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
+            </p>
+            <h3 class="story-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+            {% if post.data.summary %}<p>{{ post.data.summary }}</p>{% endif %}
+          </div>
+        </article>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>No published RingZine story currently matches these titles. Official sources above still carry the record.</p>
+    {% endif %}
+  </section>
+
+  <section class="prose champ-notes" aria-labelledby="notes-heading">
+    <h2 id="notes-heading">How this page is kept</h2>
+    <p>Day counts follow the calendar from the date the title was won through the update date on this page. A later visit can refresh those counts in the browser. If a company lists a different day total, the company history is the record.</p>
+    <p>Confirmed means WWE or AEW published the result. A rumor stays off this hub until an official page backs it. Errors go through <a href="{{ '/corrections/' | url }}">Corrections</a>.</p>
+    <p>RingZine is independent and is not affiliated with WWE or AEW.</p>
+  </section>
+</article>
+<script src="{{ '/assets/js/championships.js' | url }}" defer></script>

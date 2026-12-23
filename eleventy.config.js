@@ -9,6 +9,7 @@ import { insertHtmlAfterParagraph, isExplainer, readsForPage } from "./lib/relat
 import { metaDescription } from "./lib/meta-description.js";
 import { formatValidationErrors, validatePostsDir } from "./lib/validate-posts.js";
 import { formatGate, gatePostsDir } from "./lib/legal-hold.js";
+import { isTitleStory, titleStories } from "./lib/championships.js";
 
 const pathPrefix = pathPrefixFromSiteUrl(site.url);
 const includeDrafts = process.env.ELEVENTY_ENV === "development";
@@ -75,6 +76,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isExplainerPost", (label, title, tags) =>
     isExplainer({ data: { label, title, tags } }),
   );
+  eleventyConfig.addFilter("isTitleStory", (post) => isTitleStory(post));
+  eleventyConfig.addFilter("titleStoryList", (posts, limit = 8) => titleStories(posts, limit));
   eleventyConfig.addFilter("insertReadNext", (html, block) => insertHtmlAfterParagraph(html, block));
   eleventyConfig.addFilter("whereTag", (posts, tag) =>
     (posts || []).filter((post) => (post.data.tags || []).includes(tag)),

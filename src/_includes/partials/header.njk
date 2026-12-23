@@ -26,6 +26,7 @@
           <a href="{{ ('/topics/' ~ item.slug ~ '/') | url }}"{% if (desk and desk.slug == item.slug) or category == item.name %} aria-current="page"{% endif %}>{% set iconName = item.slug %}{% include "partials/section-icon.njk" %}{{ item.name }}</a>
         </li>
         {% endfor %}
+        <li><a href="{{ '/championships/' | url }}"{% if page.url == ("/championships/" | url) %} aria-current="page"{% endif %}>Championships</a></li>
         <li><a href="{{ '/archive/' | url }}"{% if page.url == ("/archive/" | url) %} aria-current="page"{% endif %}>Archive</a></li>
       </ul>
     </div>

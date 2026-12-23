@@ -18,6 +18,7 @@ Search and AI crawlers may read this site. Every article is labelled Confirmed (
 {% for item in site.categories %}
 - [{{ item.name | safe }}]({{ ("/topics/" ~ item.slug ~ "/") | absoluteUrl }}): {{ item.hubIntro | safe }}
 {% endfor %}
+- [Championships]({{ "/championships/" | absoluteUrl }}): Current WWE and AEW world title holders, dated reigns, and confirmed defenses
 - [Archive]({{ "/archive/" | absoluteUrl }}): Every published story
 - [About]({{ "/about/" | absoluteUrl }}): What RingZine covers and how
 - [Sources & Ethics]({{ "/sources-ethics/" | absoluteUrl }}): Editorial standards
