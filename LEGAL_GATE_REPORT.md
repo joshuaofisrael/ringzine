@@ -37,7 +37,7 @@ Live consent currently loads `gtag.js` and Cloudflare beacon before Accept (obse
 ## Tests actually run
 
 1. `npm test` (unit + production build) — pass (33).
-2. Consent Playwright (`scripts/legal-gate-consent-test.mjs`) against local `_site` and live ringzine.com — US + EEA-like locale/tz + Sec-GPC. Evidence: `legal-gate-evidence/consent-test.json`.
+2. Consent Playwright (`scripts/legal-gate-consent.mjs`) against local `_site` and live ringzine.com — US + EEA-like locale/tz + Sec-GPC. Evidence: `legal-gate-evidence/consent-test.json`.
 3. axe-core (`scripts/legal-gate-a11y.mjs`) — local + live. Evidence: `legal-gate-evidence/a11y-axe.json`. **no finding** on scanned pages.
 4. Legal pages + link check on changed pages — `legal-gate-evidence/legal-pages.json`. **no finding** for missing required legal URLs or broken local links on changed pages.
 5. License manifest — `license-manifest.csv` (103 rows including explicit unused promotion logo/photo/footage rows).
