@@ -463,5 +463,17 @@
     "license": "Original",
     "made_by": "RingZine, original AI generated photograph from site image bank (21 Nov 2026)",
     "contains_third_party_assets": false
+  },
+  "good-brothers-mlw-tna-hero": {
+    "license": "Original",
+    "made_by": "RingZine, scripts/make-graphics.py title card",
+    "contains_third_party_assets": false,
+    "notes": "No WWE/AEW/TNA/MLW logos, photos, or footage"
+  },
+  "cat-tna": {
+    "license": "Original",
+    "made_by": "RingZine, scripts/make-graphics.py section card",
+    "contains_third_party_assets": false,
+    "notes": "No promotion logos"
   }
 }

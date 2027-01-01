@@ -4,7 +4,7 @@ title: Tommaso Ciampa nicknames the AEW National Championship "Ruby" after Colli
 date: '2026-11-09'
 updatedAt: '2026-11-09'
 category: AEW
-status: confirmed
+status: reported
 summary: In a backstage video after beating Andrade El Idolo on the November 7 Collision
   filmed on the Chris Jericho Cruise, Ciampa calls the National Championship Ruby
   and says he wants more AEW gold.

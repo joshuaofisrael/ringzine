@@ -3,7 +3,7 @@ title: Spike Dudley signs a WWE Legends deal after the trademark standoff ends
 date: '2026-11-14T13:45:00.000Z'
 updatedAt: '2026-11-14T13:45:00.000Z'
 category: WWE
-status: confirmed
+status: reported
 summary: The former ECW and WWE star announced the contract on Facebook and said new merchandise is coming. He had abandoned his own trademark application for the name in early November.
 description: The former ECW and WWE star announced the contract on Facebook and said new merchandise is coming. He had abandoned his own trademark application for the name in early November.
 tags:

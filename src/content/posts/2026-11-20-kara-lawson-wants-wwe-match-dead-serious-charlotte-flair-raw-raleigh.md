@@ -3,7 +3,7 @@ title: Team USA basketball coach Kara Lawson says she is "dead serious" about a 
 date: '2026-11-20T14:45:00.000Z'
 updatedAt: '2026-11-20T14:45:00.000Z'
 category: WWE
-status: confirmed
+status: reported
 summary: Duke and Team USA women's basketball head coach Kara Lawson sat front row at Monday's Raw in Raleigh on tickets from Charlotte Flair, and now says she wants to wrestle in WWE.
 description: Duke and Team USA women's basketball head coach Kara Lawson sat front row at Monday's Raw in Raleigh on tickets from Charlotte Flair, and now says she wants to wrestle in WWE.
 tags:

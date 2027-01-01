@@ -3,7 +3,7 @@ title: Nick Khan admits WWE wants its best seats priced "as high as possible", a
 date: '2026-11-20T14:40:00.000Z'
 updatedAt: '2026-11-20T14:40:00.000Z'
 category: WWE
-status: confirmed
+status: reported
 summary: Speaking at Bloomberg's Screentime conference, WWE President Nick Khan said the company pushes its most expensive tickets as high as it can and stops short of truly family friendly pricing upstairs because brokers would buy those seats.
 description: Speaking at Bloomberg's Screentime conference, WWE President Nick Khan said the company pushes its most expensive tickets as high as it can and stops short of truly family friendly pricing upstairs because brokers would buy those seats.
 tags:

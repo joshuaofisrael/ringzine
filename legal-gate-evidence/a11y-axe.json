@@ -1,0 +1,74 @@
+[
+  {
+    "label": "local-branch",
+    "base": "http://127.0.0.1:4173",
+    "pages": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "violations": [],
+        "passes": 24,
+        "incomplete": 2
+      },
+      {
+        "url": "http://127.0.0.1:4173/articles/2026-12-27-good-brothers-departing-mlw-returning-tna-fightful-confirms-won-report-tag-team-champions/",
+        "violations": [],
+        "passes": 24,
+        "incomplete": 2
+      },
+      {
+        "url": "http://127.0.0.1:4173/editorial-policy/",
+        "violations": [],
+        "passes": 23,
+        "incomplete": 2
+      },
+      {
+        "url": "http://127.0.0.1:4173/privacy/",
+        "violations": [],
+        "passes": 23,
+        "incomplete": 2
+      },
+      {
+        "url": "http://127.0.0.1:4173/corrections/",
+        "violations": [],
+        "passes": 23,
+        "incomplete": 2
+      }
+    ]
+  },
+  {
+    "label": "live",
+    "base": "https://ringzine.com",
+    "pages": [
+      {
+        "url": "https://ringzine.com/",
+        "violations": [],
+        "passes": 24,
+        "incomplete": 2
+      },
+      {
+        "url": "https://ringzine.com/articles/2026-12-27-good-brothers-departing-mlw-returning-tna-fightful-confirms-won-report-tag-team-champions/",
+        "violations": [],
+        "passes": 24,
+        "incomplete": 2
+      },
+      {
+        "url": "https://ringzine.com/editorial-policy/",
+        "violations": [],
+        "passes": 23,
+        "incomplete": 2
+      },
+      {
+        "url": "https://ringzine.com/privacy/",
+        "violations": [],
+        "passes": 23,
+        "incomplete": 2
+      },
+      {
+        "url": "https://ringzine.com/corrections/",
+        "violations": [],
+        "passes": 23,
+        "incomplete": 2
+      }
+    ]
+  }
+]

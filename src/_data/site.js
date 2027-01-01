@@ -2,10 +2,10 @@ import { normalizeSiteUrl } from "../../lib/site-url.js";
 
 const site = {
   name: "RingZine",
-  tagline: "WWE and AEW news, results first.",
-  brandLine: "Results, news, and clearly labelled rumors from WWE and AEW.",
+  tagline: "WWE, AEW, and related wrestling news, results first.",
+  brandLine: "Results, news, and clearly labelled reports from WWE, AEW, and related desks.",
   description:
-    "RingZine covers WWE and AEW with answer first results and news. Every story is labelled Confirmed or Rumor and links its sources.",
+    "RingZine covers WWE, AEW, and related wrestling news with answer first results. Every story is labelled Confirmed, Reported, or Rumor and links its sources.",
   url: normalizeSiteUrl("https://ringzine.com"),
   locale: "en_US",
   language: "en",
@@ -42,7 +42,7 @@ const site = {
       photoAlt: "Dark RingZine WWE section card with ring ropes and the words Raw, SmackDown and premium live event results",
       description: "Raw, SmackDown, NXT, and premium live event results and news.",
       hubIntro:
-        "WWE news and results: Raw, SmackDown, and premium live events. Every story is labelled Confirmed or Rumor and links its sources.",
+        "WWE news and results: Raw, SmackDown, and premium live events. Every story is labelled Confirmed, Reported, or Rumor and links its sources.",
     },
     {
       name: "AEW",
@@ -52,7 +52,17 @@ const site = {
       photoAlt: "Dark RingZine AEW section card with ring ropes and the words Dynamite, Collision and pay per view results",
       description: "Dynamite, Collision, and pay per view results and news.",
       hubIntro:
-        "AEW news and results: Dynamite, Collision, and pay per views. Every story is labelled Confirmed or Rumor and links its sources.",
+        "AEW news and results: Dynamite, Collision, and pay per views. Every story is labelled Confirmed, Reported, or Rumor and links its sources.",
+    },
+    {
+      name: "TNA",
+      slug: "tna",
+      seoTitle: "TNA and related wrestling reports",
+      photo: "cat-tna",
+      photoAlt: "Dark RingZine TNA section card with ring ropes and the words TNA and related reports",
+      description: "TNA Wrestling reports and related non WWE, non AEW desk coverage.",
+      hubIntro:
+        "TNA and related reports. Every story is labelled Confirmed, Reported, or Rumor and links its sources. Confirmed still needs an official promotion source.",
     },
   ],
 };

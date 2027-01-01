@@ -3,7 +3,7 @@ title: Roman Reigns and The Bloodline challenge The 946 to WarGames at Survivor 
 date: '2026-11-10'
 updatedAt: '2026-11-10'
 category: WWE
-status: confirmed
+status: reported
 summary: Raw ended with Jacob Fatu's return, a brawl with The 946 and Roman Reigns
   laying down a WarGames challenge for Survivor Series.
 description: Raw ended with Jacob Fatu's return, a brawl with The 946 and Roman Reigns

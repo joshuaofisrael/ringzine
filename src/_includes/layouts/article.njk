@@ -7,7 +7,7 @@ layout: layouts/base.njk
       <a class="chip" href="{{ ('/topics/' ~ (category | categorySlug) ~ '/') | url }}">{% set iconName = category | categorySlug %}{% include "partials/section-icon.njk" %}{{ category }}</a>
       <time datetime="{{ page.date | isoDate }}">{{ page.date | displayDate }}</time>
     </p>
-    {% if status == "rumor" %}<p class="status-note"><span class="status-label status-rumor">Rumor</span>Attributed to the outlets named below. Not confirmed by the company. <a href="{{ '/editorial-policy/' | url }}">How we label stories</a></p>{% else %}<p class="status-note"><span class="status-label status-confirmed">Confirmed</span>Backed by an official source linked below. <a href="{{ '/editorial-policy/' | url }}">How we label stories</a></p>{% endif %}
+    {% if status == "rumor" %}<p class="status-note"><span class="status-label status-rumor">Rumor</span>Attributed to the outlets named below. Not an official announcement. <a href="{{ '/editorial-policy/' | url }}">How we label stories</a></p>{% elif status == "reported" %}<p class="status-note"><span class="status-label status-reported">Reported</span>Attributed to the named outlets below. Not backed by an official promotion announcement. <a href="{{ '/editorial-policy/' | url }}">How we label stories</a></p>{% else %}<p class="status-note"><span class="status-label status-confirmed">Confirmed</span>Backed by an official source linked below. <a href="{{ '/editorial-policy/' | url }}">How we label stories</a></p>{% endif %}
     <h1>{{ title }}</h1>
     <p class="byline">By <a href="{{ '/about/' | url }}">{{ author or site.author }}</a></p>
     {% if label == "analysis" %}

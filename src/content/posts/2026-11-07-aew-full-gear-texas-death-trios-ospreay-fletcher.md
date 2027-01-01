@@ -3,7 +3,7 @@ title: AEW Full Gear upgrades trios title match to Texas Death rules
 date: '2026-11-07'
 updatedAt: '2026-11-07'
 category: AEW
-status: confirmed
+status: reported
 summary: AEW confirmed on Dynamite that Hangman Page, Bandido and Brody King will
   defend the World Trios titles against Swerve Strickland, Austin Creed and Kofi under
   Texas Death rules at Full Gear, with Ospreay vs Fletcher also set.

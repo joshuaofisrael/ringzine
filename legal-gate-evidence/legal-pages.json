@@ -1,0 +1,97 @@
+{
+  "requiredLegalPages": [
+    {
+      "path": "/privacy/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/terms/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/disclaimer/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/copyright/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/corrections/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/editorial-policy/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/sources-ethics/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/ad-disclosure/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/image-policy/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/contact/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    },
+    {
+      "path": "/about/",
+      "exists": true,
+      "operatorNamed": true,
+      "notes": "present in branch build"
+    }
+  ],
+  "changedPageLinkCheck": [
+    {
+      "path": "/articles/2026-12-27-good-brothers-departing-mlw-returning-tna-fightful-confirms-won-report-tag-team-champions/",
+      "localLinks": 79,
+      "missing": []
+    },
+    {
+      "path": "/corrections/",
+      "localLinks": 58,
+      "missing": []
+    },
+    {
+      "path": "/editorial-policy/",
+      "localLinks": 58,
+      "missing": []
+    },
+    {
+      "path": "/privacy/",
+      "localLinks": 59,
+      "missing": []
+    },
+    {
+      "path": "/topics/tna/",
+      "localLinks": 63,
+      "missing": []
+    }
+  ]
+}

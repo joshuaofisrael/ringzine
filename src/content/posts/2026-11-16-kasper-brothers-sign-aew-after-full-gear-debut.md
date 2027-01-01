@@ -3,7 +3,7 @@ title: Tony Khan confirms the Kasper Brothers, formerly the Creed Brothers, are 
 date: '2026-11-16T13:50:00.000Z'
 updatedAt: '2026-11-16T13:50:00.000Z'
 category: AEW
-status: confirmed
+status: reported
 summary: Jacob and Drew Kasper attacked The Young Bucks and the Motor City Machine Guns in Phoenix, then Khan posted that the pair are signed. Their WWE run ended in early November.
 description: Jacob and Drew Kasper attacked The Young Bucks and the Motor City Machine Guns in Phoenix, then Khan posted that the pair are signed. Their WWE run ended in early November.
 tags:

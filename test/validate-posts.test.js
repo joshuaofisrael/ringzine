@@ -30,7 +30,7 @@ test("published articles need a complete sources list", () => {
   assert.deepEqual(validateSourceList([source]), []);
 });
 
-test("every published story needs a Confirmed or Rumor status", () => {
+test("every published story needs a Confirmed, Reported, or Rumor status", () => {
   const base = {
     title: "A sourced headline",
     date: "2026-10-27",
@@ -41,10 +41,17 @@ test("every published story needs a Confirmed or Rumor status", () => {
     hero,
   };
   assert.deepEqual(validatePublishedPost({ ...base, status: "confirmed" }), []);
+  assert.deepEqual(validatePublishedPost({ ...base, status: "reported" }), []);
   assert.deepEqual(validatePublishedPost({ ...base, status: "rumor" }), []);
   assert.match(validatePublishedPost(base).join(" "), /status is required/);
   assert.match(validatePublishedPost({ ...base, status: "maybe" }).join(" "), /status is required/);
   assert.match(validatePublishedPost({ ...base, status: "rumor", category: "Cars" }).join(" "), /category/);
+  const fightfulOnly = {
+    ...base,
+    status: "confirmed",
+    sources: [{ ...source, url: "https://www.fightful.com/wrestling/example/", publisher: "Fightful" }],
+  };
+  assert.match(validatePublishedPost(fightfulOnly).join(" "), /official promotion/);
 });
 
 test("drafts and complete posts follow the publish gate", () => {

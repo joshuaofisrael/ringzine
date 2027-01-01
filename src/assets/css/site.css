@@ -2194,6 +2194,7 @@ a.figure-ai {
 
 .status-label{display:inline-block;font:700 .8rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:.35rem .6rem;border-radius:4px;margin-right:.5rem}
 .status-confirmed{background:#145C38;color:#fff}
+.status-reported{background:#1F4E79;color:#fff}
 .status-rumor{background:#8A3B00;color:#fff}
 .status-note{font-size:.95rem;color:var(--muted)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}

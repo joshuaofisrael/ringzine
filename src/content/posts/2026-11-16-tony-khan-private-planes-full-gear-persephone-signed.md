@@ -3,7 +3,7 @@ title: Tony Khan says three private planes saved the Full Gear card and confirms
 date: '2026-11-16T14:00:00.000Z'
 updatedAt: '2026-11-16T14:00:00.000Z'
 category: AEW
-status: confirmed
+status: reported
 summary: At the post show media scrum, the AEW president said chartered flights got talent to Phoenix after Friday's FAA ground stop. He also said Persephone will stay beyond 2026 and claimed Full Gear pay per view buys rose year on year.
 description: At the post show media scrum, the AEW president said chartered flights got talent to Phoenix after Friday's FAA ground stop. He also said Persephone will stay beyond 2026 and claimed Full Gear pay per view buys rose year on year.
 tags:

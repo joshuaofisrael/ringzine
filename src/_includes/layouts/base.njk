@@ -23,6 +23,5 @@
   {% include "partials/footer.njk" %}
   <script src="{{ '/assets/js/header.js' | url }}" defer></script>
   <script src="{{ '/assets/js/reveal.js' | url }}" defer></script>
-  {% if site.cloudflareAnalyticsToken %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflareAnalyticsToken }}"}'></script>{% endif %}
 </body>
 </html>
