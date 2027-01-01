@@ -4,7 +4,7 @@ title: Rey Fenix wins triple threat to become number one contender for Ethan Pag
 date: '2026-11-10'
 updatedAt: '2026-11-10'
 category: WWE
-status: confirmed
+status: reported
 summary: Rey Fenix beat Chad Gable and Big Cass on Raw to earn a shot at Ethan Page,
   before The 946 attacked all three men.
 description: Rey Fenix beat Chad Gable and Big Cass on Raw to earn a shot at Ethan

@@ -7,7 +7,7 @@
       <div class="story-card-body">
       <p class="story-kicker">
         {% if post.data.draft %}<span class="badge">Unpublished draft</span>{% endif %}
-        {% if post.data.status == "rumor" %}<span class="status-label status-rumor">Rumor</span>{% else %}<span class="status-label status-confirmed">Confirmed</span>{% endif %}
+        {% if post.data.status == "rumor" %}<span class="status-label status-rumor">Rumor</span>{% elif post.data.status == "reported" %}<span class="status-label status-reported">Reported</span>{% else %}<span class="status-label status-confirmed">Confirmed</span>{% endif %}
         <a class="chip" href="{{ ('/topics/' ~ (post.data.category | categorySlug) ~ '/') | url }}">{% set iconName = post.data.category | categorySlug %}{% include "partials/section-icon.njk" %}{{ post.data.category }}</a>
         <time datetime="{{ post.date | isoDate }}">{{ post.date | displayDate }}</time>
       </p>

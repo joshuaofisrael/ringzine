@@ -3,7 +3,7 @@ title: Rey Mysterio to lead Team Mexico at Survivor Series 2026
 date: '2026-11-07'
 updatedAt: '2026-11-07'
 category: WWE
-status: confirmed
+status: reported
 summary: Rey Mysterio said he will captain Team Mexico against Team USA in a classic
   five-on-five Survivor Series match at the 28 November WarGames Premium Live Event
   in Houston.

@@ -4,7 +4,7 @@ title: John Cena sends Zilla Fatu a gift package, and two mystery challenge coin
 date: '2026-11-09'
 updatedAt: '2026-11-09'
 category: WWE
-status: confirmed
+status: reported
 summary: Zilla Fatu showed off a package from John Cena with a Rise Above Hate watch
   and two gold challenge coins whose purpose in the December 14 John Cena Classic
   he kept secret.

@@ -65,12 +65,25 @@ test("RingZine production build", { timeout: 120000 }, () => {
       assert.match(src, /window\.__mtmGaId\s*=\s*"G-6XNF3J2GZD"/, `${rel} missing GA id`);
       assert.match(src, /\/assets\/js\/consent\.js/, `${rel} missing consent script`);
       assert.doesNotMatch(src, /googletagmanager\.com\/gtag\/js\?id=/, `${rel} loads gtag before consent`);
-      assert.match(src, /data-consent-open/, `${rel} missing cookie choices button`);
+      assert.doesNotMatch(src, /cloudflareinsights\.com\/beacon\.min\.js/, `${rel} loads Cloudflare beacon before consent`);
+      assert.match(src, /data-consent-open/, `${rel} missing cookie settings button`);
+      assert.match(src, /window\.__mtmCfToken\s*=\s*"eac63f2b5dbc4539a2d95249baab6472"/, `${rel} missing Cloudflare token bridge`);
     }
   }
 
   const consent = read("assets/js/consent.js");
-  for (const needle of ["mtm-consent", "mtm-analytics-consent", '"acc"', '"rej"', "data-consent-open", "denied", "granted"]) {
+  for (const needle of [
+    "mtm-consent",
+    "mtm-analytics-consent",
+    '"acc"',
+    '"rej"',
+    "data-consent-open",
+    "denied",
+    "granted",
+    "globalPrivacyControl",
+    "page_location",
+    "beacon.min.js",
+  ]) {
     assert.ok(consent.includes(needle) || consent.includes(needle.replace(/"/g, "'")), `consent.js missing ${needle}`);
   }
 
@@ -82,9 +95,11 @@ test("RingZine production build", { timeout: 120000 }, () => {
   const privacy = visible(read("privacy/index.html"));
   assert.match(privacy, /Google Analytics 4/);
   assert.match(privacy, /Google AdSense/);
-  assert.match(privacy, /third party vendors/);
+  assert.match(privacy, /Global Privacy Control/);
+  assert.match(privacy, /does not load until you click Accept/);
   assert.match(privacy, /cookies/);
   assert.match(privacy, /https:\/\/adssettings\.google\.com/);
+  assert.match(privacy, /certified CMP/);
   assert.match(visible(read("terms/index.html")), /Florida/);
 
   const postsDir = path.join(root, "src/content/posts");
@@ -105,7 +120,8 @@ test("RingZine production build", { timeout: 120000 }, () => {
       continue;
     }
     const page = read(`articles/${slug}/index.html`);
-    const label = data.status === "rumor" ? "Rumor" : "Confirmed";
+    const label =
+      data.status === "rumor" ? "Rumor" : data.status === "reported" ? "Reported" : "Confirmed";
     assert.match(page, new RegExp(`class="status-label status-${data.status}">${label}<`), `${name} label`);
     for (const s of data.sources) assert.ok(page.includes(s.url.replace(/&/g, "&amp;")) || page.includes(s.url), `${name} source ${s.url}`);
     const ld = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));

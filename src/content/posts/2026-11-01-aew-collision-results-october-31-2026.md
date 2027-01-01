@@ -3,7 +3,7 @@ title: "AEW Collision results, October 31, 2026: Triangle of Madness retain, Dra
 date: 2026-11-01
 updatedAt: 2026-11-01
 category: AEW
-status: confirmed
+status: reported
 summary: "The Triangle of Madness kept the Artist of Stardom titles against Trinity's team, Ilja Dragunov beat The Beast Mortos, and Tommaso Ciampa earned an AEW National Title shot for next week."
 description: "AEW Fright Night Collision results for October 31, 2026 from St. Louis: Triangle of Madness vs. Hazuki, Koguma and Fuwa-chan, Ilja Dragunov vs. The Beast Mortos, Ciampa vs. Sydal and more."
 tags:

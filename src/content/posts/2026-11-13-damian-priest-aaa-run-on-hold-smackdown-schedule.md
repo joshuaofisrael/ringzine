@@ -3,7 +3,7 @@ title: Damian Priest says his AAA run is on hold because of his SmackDown schedu
 date: '2026-11-13T13:45:00.000Z'
 updatedAt: '2026-11-13T13:45:00.000Z'
 category: WWE
-status: confirmed
+status: reported
 summary: The former World Heavyweight Champion said getting to Mexico for Saturday shows after Friday SmackDown was too hard, so he missed two advertised AAA dates and the run has been paused.
 description: The former World Heavyweight Champion said getting to Mexico for Saturday shows after Friday SmackDown was too hard, so he missed two advertised AAA dates and the run has been paused.
 tags:

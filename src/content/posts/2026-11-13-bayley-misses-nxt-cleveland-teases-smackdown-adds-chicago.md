@@ -3,7 +3,7 @@ title: Bayley pulls out of tonight's NXT Cleveland show and hints at a SmackDown
 date: '2026-11-13T13:35:00.000Z'
 updatedAt: '2026-11-13T13:35:00.000Z'
 category: WWE
-status: confirmed
+status: reported
 summary: Bayley said she will miss the NXT live event at the Agora Theatre on 13 November because she has business to handle, adding a SmackDown logo to her post. She is still booked for NXT Detroit and now NXT Chicago.
 description: Bayley said she will miss the NXT live event at the Agora Theatre on 13 November because she has business to handle, adding a SmackDown logo to her post. She is still booked for NXT Detroit and now NXT Chicago.
 tags:

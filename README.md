@@ -20,8 +20,8 @@ Create `src/content/posts/YYYY-MM-DD-slug.md`. Required front matter:
 title: Headline
 date: 2026-10-27
 updatedAt: 2026-10-27
-category: WWE            # WWE or AEW
-status: confirmed        # confirmed or rumor
+category: WWE            # WWE, AEW, or TNA
+status: confirmed        # confirmed, reported, or rumor
 summary: One sentence dek.
 tags: [wwe-raw]
 hero:
@@ -41,7 +41,7 @@ publishAt: "2026-10-29T11:00:00Z"  # optional UTC time. Hidden until then.
 
 Rules:
 
-* Every story is labelled Confirmed or Rumor. A rumor names and links the public outlet that reported it.
+* Every story is labelled Confirmed, Reported, or Rumor. Confirmed needs an official promotion source. Reported and Rumor name and link the public outlet.
 * Link the phrase you cite inline, and list every source in `sources`.
 * No WWE or AEW footage, photos or logos. Use original title cards: `python3 scripts/make-graphics.py src/assets/images/NAME "KICKER" "Title" d97706`.
 * No dashes or hyphenated compounds in visible copy. Never use the word Signal in a name.
@@ -50,7 +50,7 @@ Rules:
 
 ## Analytics and consent
 
-GA4 (`site.ga4MeasurementId`) loads only after the visitor accepts in the `#mtm-consent` banner (`src/assets/js/consent.js`). Consent Mode defaults to denied. The choice is stored under `mtm-analytics-consent`; the footer Cookie choices button reopens the banner.
+GA4 (`site.ga4MeasurementId`) loads only after the visitor accepts in the `#mtm-consent` banner (`src/assets/js/consent.js`). Consent Mode defaults to denied. The choice is stored under `mtm-analytics-consent`; GPC is treated as Reject; the footer Cookie settings button reopens the banner. Cloudflare Web Analytics loads only after Accept.
 
 ## Contact
 

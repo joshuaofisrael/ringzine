@@ -1,0 +1,261 @@
+[
+  {
+    "target": "local-us",
+    "base": "http://127.0.0.1:4173",
+    "note": "Real geo-IP cannot be simulated; locale/tz only.",
+    "beforeInteraction": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {}
+    },
+    "afterReject": {
+      "skipped": "banner not visible (stored choice or GPC path)"
+    },
+    "afterWithdraw": {
+      "skipped": "no cookie settings control"
+    },
+    "afterAccept": {
+      "skipped": "no cookie settings control"
+    }
+  },
+  {
+    "target": "local-eea",
+    "base": "http://127.0.0.1:4173",
+    "note": "Real geo-IP cannot be simulated; locale/tz only.",
+    "beforeInteraction": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {}
+    },
+    "afterReject": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterWithdraw": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterAccept": {
+      "thirdPartyMatched": [
+        "https://cloudflareinsights.com/cdn-cgi/rum",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-6XNF3J2GZD&gtm=45je6cg1v9283855300za208zd9283855300xf1&_p=1798771291726&gcs=G101&gcd=13q3r3q3q7l1&npa=1&dma_cps=-&dma=0&cid=558087065.1798771292&frm=0&ngs=1&pscdl=denied&rcb=15&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=de-de&_s=1&tag_exp=115616985~115938465~115938469~119793972~120213116~120385422~124896445~125040403~125040411&dl=http%3A%2F%2F127.0.0.1%3A4173%2F&sid=1798771291&sct=1&seg=0&dt=RingZine%20%7C%20WWE%2C%20AEW%2C%20and%20related%20wrestling%20news%2C%20results%20first.&_tu=CAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=7904"
+      ],
+      "cookies": [
+        {
+          "name": "_ga",
+          "domain": "127.0.0.1"
+        },
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": "127.0.0.1"
+        }
+      ],
+      "localStorage": {
+        "mtm-analytics-consent": "granted"
+      }
+    }
+  },
+  {
+    "target": "local-gpc",
+    "base": "http://127.0.0.1:4173",
+    "note": "Real geo-IP cannot be simulated; locale/tz only.",
+    "beforeInteraction": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterReject": {
+      "skipped": "banner not visible (stored choice or GPC path)"
+    },
+    "afterWithdraw": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterAccept": {
+      "thirdPartyMatched": [
+        "https://cloudflareinsights.com/cdn-cgi/rum",
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-6XNF3J2GZD&gtm=45je6cg1v9283855300za208zd9283855300xf1&_p=1798771299544&gcs=G101&gcd=13q3r3q3q7l1&npa=1&dma_cps=-&dma=0&cid=541950524.1798771300&frm=0&ngs=1&pscdl=denied&rcb=4&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938469~119404696~120213116~120385422~125040403~125040411&dl=http%3A%2F%2F127.0.0.1%3A4173%2F&sid=1798771299&sct=1&seg=0&dt=RingZine%20%7C%20WWE%2C%20AEW%2C%20and%20related%20wrestling%20news%2C%20results%20first.&_tu=CAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=5381"
+      ],
+      "cookies": [
+        {
+          "name": "_ga",
+          "domain": "127.0.0.1"
+        },
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": "127.0.0.1"
+        }
+      ],
+      "localStorage": {
+        "mtm-analytics-consent": "granted"
+      }
+    }
+  },
+  {
+    "target": "live-us",
+    "base": "https://ringzine.com",
+    "note": "Real geo-IP cannot be simulated; locale/tz only.",
+    "beforeInteraction": {
+      "thirdPartyMatched": [
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-6XNF3J2GZD&gtm=45je6cg1v9283855300za208zd9283855300xf1&_p=1798771302251&gcs=G101&gcd=13p3t3p3p7l1&npa=1&dma_cps=-&dma=0&cid=1986807957.1798771302&frm=0&ngs=1&pscdl=denied&rcb=8&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938466~115938468~120213116~120385422~124896446~125040403~125040411&sid=1798771302&sct=1&seg=0&dl=https%3A%2F%2Fringzine.com%2F&dt=RingZine%20%7C%20WWE%20and%20AEW%20news%2C%20results%20first.&_tu=CAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=289",
+        "https://cloudflareinsights.com/cdn-cgi/rum"
+      ],
+      "cookies": [
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": ".ringzine.com"
+        },
+        {
+          "name": "_ga",
+          "domain": ".ringzine.com"
+        }
+      ],
+      "localStorage": {}
+    },
+    "afterReject": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterWithdraw": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterAccept": {
+      "thirdPartyMatched": [],
+      "cookies": [
+        {
+          "name": "_ga",
+          "domain": ".ringzine.com"
+        },
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": ".ringzine.com"
+        }
+      ],
+      "localStorage": {
+        "mtm-analytics-consent": "granted"
+      }
+    }
+  },
+  {
+    "target": "live-eea",
+    "base": "https://ringzine.com",
+    "note": "Real geo-IP cannot be simulated; locale/tz only.",
+    "beforeInteraction": {
+      "thirdPartyMatched": [
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-6XNF3J2GZD&gtm=45je6cg1v9283855300za208zd9283855300xf1&_p=1798771312814&gcs=G101&gcd=13p3t3p3p7l1&npa=1&dma_cps=-&dma=0&cid=1991394586.1798771313&frm=0&ngs=1&pscdl=denied&rcb=15&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=de-de&_s=1&tag_exp=115616985~115938466~115938469~119404696~120213116~120385422~125040403~125040411&sid=1798771312&sct=1&seg=0&dl=https%3A%2F%2Fringzine.com%2F&dt=RingZine%20%7C%20WWE%20and%20AEW%20news%2C%20results%20first.&_tu=CAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=288",
+        "https://cloudflareinsights.com/cdn-cgi/rum"
+      ],
+      "cookies": [
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": ".ringzine.com"
+        },
+        {
+          "name": "_ga",
+          "domain": ".ringzine.com"
+        }
+      ],
+      "localStorage": {}
+    },
+    "afterReject": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterWithdraw": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterAccept": {
+      "thirdPartyMatched": [],
+      "cookies": [
+        {
+          "name": "_ga",
+          "domain": ".ringzine.com"
+        },
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": ".ringzine.com"
+        }
+      ],
+      "localStorage": {
+        "mtm-analytics-consent": "granted"
+      }
+    }
+  },
+  {
+    "target": "live-gpc",
+    "base": "https://ringzine.com",
+    "note": "Real geo-IP cannot be simulated; locale/tz only.",
+    "beforeInteraction": {
+      "thirdPartyMatched": [
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-6XNF3J2GZD&gtm=45je6cg1v9283855300za208zd9283855300xf1&_p=1798771323293&gcs=G101&gcd=13p3t3p3p7l1&npa=1&dma_cps=-&dma=0&cid=1866742051.1798771323&frm=0&ngs=1&pscdl=denied&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B161.0.8219.4%7CChromium%3B161.0.8219.4%7CNot%253BA%253DBrand%3B24.0.0.0&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~120213116~120385423~125040403~125040411&sid=1798771323&sct=1&seg=0&dl=https%3A%2F%2Fringzine.com%2F&dt=RingZine%20%7C%20WWE%20and%20AEW%20news%2C%20results%20first.&_tu=CAg&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=258",
+        "https://cloudflareinsights.com/cdn-cgi/rum"
+      ],
+      "cookies": [
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": ".ringzine.com"
+        },
+        {
+          "name": "_ga",
+          "domain": ".ringzine.com"
+        }
+      ],
+      "localStorage": {}
+    },
+    "afterReject": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterWithdraw": {
+      "thirdPartyMatched": [],
+      "cookies": [],
+      "localStorage": {
+        "mtm-analytics-consent": "denied"
+      }
+    },
+    "afterAccept": {
+      "thirdPartyMatched": [],
+      "cookies": [
+        {
+          "name": "_ga",
+          "domain": ".ringzine.com"
+        },
+        {
+          "name": "_ga_6XNF3J2GZD",
+          "domain": ".ringzine.com"
+        }
+      ],
+      "localStorage": {
+        "mtm-analytics-consent": "granted"
+      }
+    }
+  }
+]

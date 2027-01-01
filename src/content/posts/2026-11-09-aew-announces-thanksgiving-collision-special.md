@@ -4,7 +4,7 @@ title: AEW sets Thanksgiving-night Collision for November 26 after Thanksgiving 
 date: '2026-11-09'
 updatedAt: '2026-11-09'
 category: AEW
-status: confirmed
+status: reported
 summary: AEW will tape a special Thanksgiving edition of Collision on November 25
   in Omaha and air it on Thursday, November 26, at 8 p.m. ET on TNT and HBO Max.
 description: AEW's Thanksgiving Collision airs Thursday, November 26, at 8 p.m. ET

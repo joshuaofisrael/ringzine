@@ -3,7 +3,7 @@ title: WWE president Nick Khan names Oba Femi the company's next big thing, and 
 date: '2026-11-19T17:00:00.000Z'
 updatedAt: '2026-11-19T17:00:00.000Z'
 category: WWE
-status: confirmed
+status: reported
 summary: Khan says WWE stopped looking for the next John Cena and started recruiting college athletes. The Undertaker's campus visits brought in Femi, a former University of Alabama shot putter Khan says looks like no wrestler before him.
 description: Khan says WWE stopped looking for the next John Cena and started recruiting college athletes. The Undertaker's campus visits brought in Femi, a former University of Alabama shot putter Khan says looks like no wrestler before him.
 tags:

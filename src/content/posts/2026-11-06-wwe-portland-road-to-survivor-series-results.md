@@ -3,7 +3,7 @@ title: WWE Road to Survivor Series event delivers Street Fight finish in Portlan
 date: '2026-11-06'
 updatedAt: '2026-11-06'
 category: WWE
-status: confirmed
+status: reported
 summary: WWE’s Portland, Maine house show on 5 November featured title defences, a
   six woman tag match and a restarted main event between CM Punk and Kevin Owens.
 description: WWE’s Portland, Maine house show on 5 November featured title defences,
